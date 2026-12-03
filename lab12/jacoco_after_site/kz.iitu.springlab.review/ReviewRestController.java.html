@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ReviewRestController.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-lab-01</a> &gt; <a href="index.source.html" class="el_package">kz.iitu.springlab.review</a> &gt; <span class="el_source">ReviewRestController.java</span></div><h1>ReviewRestController.java</h1><pre class="source lang-java linenums">package kz.iitu.springlab.review;
+
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.*;
+
+import java.security.Principal;
+import java.util.List;
+
+@RestController
+@RequestMapping(&quot;/api/books/{bookId}/reviews&quot;)
+public class ReviewRestController {
+
+    private final ReviewService service;
+
+<span class="fc" id="L16">    public ReviewRestController(ReviewService service) {</span>
+<span class="fc" id="L17">        this.service = service;</span>
+<span class="fc" id="L18">    }</span>
+
+    @GetMapping
+    public List&lt;ReviewResponse&gt; forBook(@PathVariable long bookId) {
+<span class="nc" id="L22">        return service.forBook(bookId);</span>
+    }
+
+    @PostMapping
+    @ResponseStatus(HttpStatus.CREATED)
+    public ReviewResponse add(@PathVariable long bookId, @Valid @RequestBody ReviewRequest request,
+                              @RequestParam(required = false) String reader, Principal principal) {
+        // the logged-in user once security exists (lab 10); before that, ?reader=
+<span class="nc bnc" id="L30" title="All 4 branches missed.">        String who = principal != null ? principal.getName() : (reader == null ? &quot;anonymous&quot; : reader);</span>
+<span class="nc" id="L31">        return service.add(bookId, who, request);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

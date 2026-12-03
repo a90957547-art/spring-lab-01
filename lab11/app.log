@@ -8,37 +8,37 @@
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:00:06.471Z  INFO 4581 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Starting SpringLab01Application v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 4581 (/home/runner/work/spring-lab-01/spring-lab-01/app/target/spring-lab-01-0.0.1-SNAPSHOT.jar started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:00:06.475Z  INFO 4581 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : No active profile set, falling back to 1 default profile: "default"
-2026-12-03T13:00:07.332Z  INFO 4581 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-03T13:00:07.393Z  INFO 4581 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 6 JPA repository interfaces.
-2026-12-03T13:00:07.957Z  INFO 4581 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-03T13:00:07.968Z  INFO 4581 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-03T13:00:07.969Z  INFO 4581 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-12-03T13:00:07.986Z  INFO 4581 --- [spring-lab-01] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1458 ms
-2026-12-03T13:00:08.275Z  INFO 4581 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-03T13:00:08.497Z  INFO 4581 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7345f97d
-2026-12-03T13:00:08.498Z  INFO 4581 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-03T13:00:08.517Z  INFO 4581 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/springlab (PostgreSQL 17.12)
-2026-12-03T13:00:08.573Z  INFO 4581 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
-2026-12-03T13:00:08.576Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 10 migrations (execution time 00:00.019s)
-2026-12-03T13:00:08.588Z  INFO 4581 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
-2026-12-03T13:00:08.639Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
-2026-12-03T13:00:08.653Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
-2026-12-03T13:00:08.694Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
-2026-12-03T13:00:08.709Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
-2026-12-03T13:00:08.732Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
-2026-12-03T13:00:08.747Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
-2026-12-03T13:00:08.764Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
-2026-12-03T13:00:08.774Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
-2026-12-03T13:00:08.815Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
-2026-12-03T13:00:08.832Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
-2026-12-03T13:00:08.844Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
-2026-12-03T13:00:08.854Z  INFO 4581 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 10 migrations to schema "public", now at version v10 (execution time 00:00.080s)
-2026-12-03T13:00:08.940Z  INFO 4581 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-03T13:00:08.990Z  INFO 4581 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
-2026-12-03T13:00:09.338Z  INFO 4581 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-03T13:00:09.419Z  INFO 4581 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-03T13:18:00.458Z  INFO 3963 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Starting SpringLab01Application v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 3963 (/home/runner/work/spring-lab-01/spring-lab-01/app/target/spring-lab-01-0.0.1-SNAPSHOT.jar started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:18:00.461Z  INFO 3963 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:18:01.170Z  INFO 3963 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T13:18:01.220Z  INFO 3963 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 43 ms. Found 6 JPA repository interfaces.
+2026-12-03T13:18:01.785Z  INFO 3963 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-03T13:18:01.797Z  INFO 3963 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T13:18:01.797Z  INFO 3963 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-03T13:18:01.817Z  INFO 3963 --- [spring-lab-01] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1314 ms
+2026-12-03T13:18:02.080Z  INFO 3963 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T13:18:02.252Z  INFO 3963 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7345f97d
+2026-12-03T13:18:02.254Z  INFO 3963 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T13:18:02.281Z  INFO 3963 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/springlab (PostgreSQL 17.12)
+2026-12-03T13:18:02.322Z  INFO 3963 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-03T13:18:02.324Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 10 migrations (execution time 00:00.012s)
+2026-12-03T13:18:02.333Z  INFO 3963 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-03T13:18:02.404Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-03T13:18:02.411Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
+2026-12-03T13:18:02.445Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
+2026-12-03T13:18:02.460Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
+2026-12-03T13:18:02.484Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
+2026-12-03T13:18:02.500Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
+2026-12-03T13:18:02.521Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
+2026-12-03T13:18:02.529Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
+2026-12-03T13:18:02.538Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
+2026-12-03T13:18:02.544Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
+2026-12-03T13:18:02.556Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
+2026-12-03T13:18:02.566Z  INFO 3963 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 10 migrations to schema "public", now at version v10 (execution time 00:00.073s)
+2026-12-03T13:18:02.660Z  INFO 3963 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T13:18:02.719Z  INFO 3963 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-03T13:18:02.965Z  INFO 3963 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T13:18:03.028Z  INFO 3963 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:5432/springlab]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
@@ -50,19 +50,19 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-03T13:00:10.232Z  INFO 4581 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-03T13:00:10.278Z  INFO 4581 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-03T13:00:10.337Z  INFO 4581 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-03T13:00:10.786Z  INFO 4581 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
-2026-12-03T13:00:11.015Z  INFO 4581 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
-2026-12-03T13:00:11.279Z  INFO 4581 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-03T13:00:11.290Z  INFO 4581 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Started SpringLab01Application in 5.221 seconds (process running for 5.727)
-2026-12-03T13:00:11.703Z  INFO 4581 --- [spring-lab-01] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-03T13:00:11.703Z  INFO 4581 --- [spring-lab-01] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-03T13:00:11.705Z  INFO 4581 --- [spring-lab-01] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-12-03T13:00:12.575Z  INFO 4581 --- [spring-lab-01] [nio-8080-exec-2] k.i.s.s.DatabaseUserDetailsService       : password of 'admin' re-encoded: {bcrypt} -> {argon2}
-2026-12-03T13:00:13.400Z  INFO 4581 --- [spring-lab-01] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-03T13:00:13.402Z  INFO 4581 --- [spring-lab-01] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-03T13:00:13.407Z  INFO 4581 --- [spring-lab-01] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-03T13:00:13.410Z  INFO 4581 --- [spring-lab-01] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-03T13:00:13.413Z  INFO 4581 --- [spring-lab-01] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-03T13:18:03.637Z  INFO 3963 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T13:18:03.684Z  INFO 3963 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:18:03.741Z  INFO 3963 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T13:18:04.147Z  INFO 3963 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-12-03T13:18:04.282Z  INFO 3963 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-03T13:18:04.465Z  INFO 3963 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T13:18:04.473Z  INFO 3963 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Started SpringLab01Application in 4.357 seconds (process running for 4.793)
+2026-12-03T13:18:04.800Z  INFO 3963 --- [spring-lab-01] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T13:18:04.801Z  INFO 3963 --- [spring-lab-01] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T13:18:04.802Z  INFO 3963 --- [spring-lab-01] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-03T13:18:05.543Z  INFO 3963 --- [spring-lab-01] [nio-8080-exec-2] k.i.s.s.DatabaseUserDetailsService       : password of 'admin' re-encoded: {bcrypt} -> {argon2}
+2026-12-03T13:18:05.934Z  INFO 3963 --- [spring-lab-01] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-03T13:18:05.936Z  INFO 3963 --- [spring-lab-01] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-03T13:18:05.939Z  INFO 3963 --- [spring-lab-01] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:18:05.941Z  INFO 3963 --- [spring-lab-01] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T13:18:05.943Z  INFO 3963 --- [spring-lab-01] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

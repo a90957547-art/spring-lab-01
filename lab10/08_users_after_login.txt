@@ -2,8 +2,8 @@
 ### select username, password_hash from app_user;  (after user and admin logged in through the browser)
  id | username |                                               password_hash                                               | len 
 ----+----------+-----------------------------------------------------------------------------------------------------------+-----
-  1 | user     | {argon2}$argon2id$v=19$m=16384,t=2,p=1$w1/v2QKZq06IO3Upfib+ag$O1EzxwExpKpJ4zos1/5JhTZP07qVpLQCivyXjdkTRSg | 105
-  2 | admin    | {argon2}$argon2id$v=19$m=16384,t=2,p=1$iiZpdBBgHDK6XdkddbjajA$KcBvpcTudGqaMpWr/8lt8sfLLQWs8A1Mv5fZyqTwgi0 | 105
+  1 | user     | {argon2}$argon2id$v=19$m=16384,t=2,p=1$lrpm/yc+vPPcXlM8WDmmlg$Vpvd5zK2t+n3ltlhxmloas7t0miCXc5+sMoLgZhR8dQ | 105
+  2 | admin    | {argon2}$argon2id$v=19$m=16384,t=2,p=1$GEzCh8hEnVXZV5X13JoFsw$3up2TGE1GtV2QgXMCgZXckiAcx3lkFw3hbJxxRRK74I | 105
 (2 rows)
 
 

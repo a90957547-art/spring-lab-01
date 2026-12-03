@@ -2,7 +2,7 @@
 ### Task 1.2 - spring-boot-starter-security added to lab09, no configuration
 $ curl -i -H "Accept: text/html" localhost:8080/books     (as a browser asks)
 HTTP/1.1 302 
-Set-Cookie: JSESSIONID=1303799ADB2B6E915F1D823BEA189733; Path=/; HttpOnly
+Set-Cookie: JSESSIONID=F16739C64E7DDC142E025A6B2C8A64A6; Path=/; HttpOnly
 X-Content-Type-Options: nosniff
 X-XSS-Protection: 0
 Cache-Control: no-cache, no-store, max-age=0, must-revalidate
@@ -10,13 +10,13 @@ Pragma: no-cache
 
 $ curl -i localhost:8080/books     (curl default: Accept */*)
 HTTP/1.1 401 
-Set-Cookie: JSESSIONID=63A72763A4453728F63D2153CAC048FD; Path=/; HttpOnly
+Set-Cookie: JSESSIONID=66F0DA50386FEB453BA763F70156A9CC; Path=/; HttpOnly
 WWW-Authenticate: Basic realm="Realm", charset="UTF-8"
 X-Content-Type-Options: nosniff
 
 $ curl -i localhost:8080/api/books
 HTTP/1.1 401 
-Set-Cookie: JSESSIONID=0C087DE0239F55ECA4D41AE95A5462AF; Path=/; HttpOnly
+Set-Cookie: JSESSIONID=329B7906FA688A58F3A68A000903CADD; Path=/; HttpOnly
 WWW-Authenticate: Basic realm="Realm", charset="UTF-8"
 X-Content-Type-Options: nosniff
 
@@ -24,5 +24,5 @@ $ curl -s localhost:8080/login | grep -o "<title>.*</title>"
 <title>Please sign in</title>
 
 log:
-Using generated security password: 7b38d0ba-654a-4c0f-9bd5-ebacfa6ddfb8
+Using generated security password: d1c3a839-8beb-4ff7-b76b-77bfa196d53f
 This generated password is for development use only. Your security configuration must be updated before running your application in production.

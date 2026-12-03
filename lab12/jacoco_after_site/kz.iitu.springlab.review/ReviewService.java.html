@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ReviewService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-lab-01</a> &gt; <a href="index.source.html" class="el_package">kz.iitu.springlab.review</a> &gt; <span class="el_source">ReviewService.java</span></div><h1>ReviewService.java</h1><pre class="source lang-java linenums">package kz.iitu.springlab.review;
+
+import kz.iitu.springlab.book.Book;
+import kz.iitu.springlab.book.BookNotFoundException;
+import kz.iitu.springlab.book.BookRepository;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.time.Clock;
+import java.time.Instant;
+import java.util.List;
+
+@Service
+@Transactional(readOnly = true)
+public class ReviewService {
+
+    private final ReviewRepository reviews;
+    private final BookRepository books;
+    private final Clock clock;
+
+<span class="fc" id="L21">    public ReviewService(ReviewRepository reviews, BookRepository books, Clock clock) {</span>
+<span class="fc" id="L22">        this.reviews = reviews;</span>
+<span class="fc" id="L23">        this.books = books;</span>
+<span class="fc" id="L24">        this.clock = clock;</span>
+<span class="fc" id="L25">    }</span>
+
+    /** Reviews of a book, newest first. A book that does not exist is a 404, not an empty list. */
+    public List&lt;ReviewResponse&gt; forBook(long bookId) {
+<span class="fc bfc" id="L29" title="All 2 branches covered.">        if (!books.existsById(bookId)) {</span>
+<span class="fc" id="L30">            throw new BookNotFoundException(bookId);</span>
+        }
+<span class="fc" id="L32">        return reviews.findByBookIdOrderByCreatedAtDesc(bookId).stream().map(ReviewResponse::of).toList();</span>
+    }
+
+    /**
+     * A reader may review a book once. A second review by the same reader is refused here, with a clear
+     * message, before the unique constraint uq_review_book_reader would refuse it with a bare SQL error.
+     */
+    @Transactional
+    public ReviewResponse add(long bookId, String reader, ReviewRequest request) {
+<span class="pc" id="L41">        Book book = books.findById(bookId).orElseThrow(() -&gt; new BookNotFoundException(bookId));</span>
+<span class="fc bfc" id="L42" title="All 2 branches covered.">        if (reviews.existsByBookIdAndReader(bookId, reader)) {</span>
+<span class="fc" id="L43">            throw new DuplicateReviewException(bookId, reader);</span>
+        }
+<span class="fc bfc" id="L45" title="All 4 branches covered.">        String comment = request.comment() == null || request.comment().isBlank() ? null : request.comment().strip();</span>
+<span class="fc" id="L46">        Review saved = reviews.save(new Review(book, reader, request.rating(), comment, Instant.now(clock)));</span>
+<span class="fc" id="L47">        return ReviewResponse.of(saved);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

@@ -1,59 +1,59 @@
 
 ### MVC, platform threads (pool of 10)
-thread field: {"thread":"Thread[#37,http-nio-8080-exec-4,5,main]","ok":true}
+thread field: {"ok":true,"thread":"Thread[#35,http-nio-8080-exec-2,5,main]"}
 --- run 1
 Summary:
   Success rate:	100.00%
-  Total:	60.3219 sec
-  Slowest:	5.4393 sec
-  Fastest:	0.3006 sec
-  Average:	4.3652 sec
-  Requests/sec:	33.1555
+  Total:	60.3129 sec
+  Slowest:	6.0363 sec
+  Fastest:	0.3004 sec
+  Average:	4.3649 sec
+  Requests/sec:	33.1604
 
   Total data:	121.29 KiB
   Size/request:	62 B
   Size/sec:	2.01 KiB
 
 Response time histogram:
-  0.301 sec [1]    |
-  0.814 sec [156]  |■■■
-  1.328 sec [15]   |
-  1.842 sec [19]   |
-  2.356 sec [10]   |
-  2.870 sec [20]   |
-  3.384 sec [20]   |
-  3.898 sec [10]   |
-  4.412 sec [19]   |
-  4.925 sec [1321] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
-  5.439 sec [409]  |■■■■■■■■■
+  0.300 sec [1]   |
+  0.874 sec [242] |■■■■■■■■■
+  1.448 sec [19]  |
+  2.021 sec [16]  |
+  2.595 sec [16]  |
+  3.168 sec [17]  |
+  3.742 sec [16]  |
+  4.316 sec [17]  |
+  4.889 sec [742] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  5.463 sec [796] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  6.036 sec [118] |■■■■
 
 Response time distribution:
-  10.00% in 2.1235 sec
-  25.00% in 4.5225 sec
-  50.00% in 4.8212 sec
-  75.00% in 4.8276 sec
-  90.00% in 5.1335 sec
-  95.00% in 5.1360 sec
-  99.00% in 5.4358 sec
-  99.90% in 5.4381 sec
-  99.99% in 5.4393 sec
+  10.00% in 0.3036 sec
+  25.00% in 4.8191 sec
+  50.00% in 4.8218 sec
+  75.00% in 5.1269 sec
+  90.00% in 5.4383 sec
+  95.00% in 5.7317 sec
+  99.00% in 5.7379 sec
+  99.90% in 6.0359 sec
+  99.99% in 6.0363 sec
 
 
 Details (average, fastest, slowest):
-  DNS+dialup:	0.0031 sec, 0.0011 sec, 0.0058 sec
+  DNS+dialup:	0.0018 sec, 0.0010 sec, 0.0028 sec
   DNS-lookup:	0.0000 sec, 0.0000 sec, 0.0000 sec
-  First byte:	4.3652 sec, 0.3006 sec, 5.4393 sec
+  First byte:	4.3649 sec, 0.3004 sec, 6.0363 sec
 
 Status code distribution:
   [200] 2000 responses
 --- run 2
 Summary:
   Success rate:	100.00%
-  Total:	60.2271 sec
-  Slowest:	5.4222 sec
+  Total:	60.2242 sec
+  Slowest:	5.1217 sec
   Fastest:	0.3004 sec
-  Average:	4.3587 sec
-  Requests/sec:	33.2077
+  Average:	4.3585 sec
+  Requests/sec:	33.2092
 
   Total data:	121.29 KiB
   Size/request:	62 B
@@ -61,44 +61,44 @@ Summary:
 
 Response time histogram:
   0.300 sec [1]    |
-  0.813 sec [180]  |■■■■■
-  1.325 sec [18]   |
-  1.837 sec [19]   |
-  2.349 sec [10]   |
-  2.861 sec [19]   |
-  3.373 sec [19]   |
-  3.886 sec [9]    |
-  4.398 sec [20]   |
-  4.910 sec [1094] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
-  5.422 sec [611]  |■■■■■■■■■■■■■■■■■
+  0.783 sec [158]  |■■■
+  1.265 sec [19]   |
+  1.747 sec [10]   |
+  2.229 sec [19]   |
+  2.711 sec [9]    |
+  3.193 sec [19]   |
+  3.675 sec [17]   |
+  4.157 sec [10]   |
+  4.640 sec [185]  |■■■
+  5.122 sec [1553] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 
 Response time distribution:
-  10.00% in 1.5117 sec
-  25.00% in 4.8154 sec
+  10.00% in 2.1114 sec
+  25.00% in 4.8156 sec
   50.00% in 4.8171 sec
-  75.00% in 5.1171 sec
-  90.00% in 5.1192 sec
-  95.00% in 5.1202 sec
-  99.00% in 5.4181 sec
-  99.90% in 5.4222 sec
-  99.99% in 5.4222 sec
+  75.00% in 4.8191 sec
+  90.00% in 5.1179 sec
+  95.00% in 5.1187 sec
+  99.00% in 5.1202 sec
+  99.90% in 5.1217 sec
+  99.99% in 5.1217 sec
 
 
 Details (average, fastest, slowest):
-  DNS+dialup:	0.0018 sec, 0.0010 sec, 0.0028 sec
+  DNS+dialup:	0.0019 sec, 0.0010 sec, 0.0028 sec
   DNS-lookup:	0.0000 sec, 0.0000 sec, 0.0000 sec
-  First byte:	4.3587 sec, 0.3004 sec, 5.4222 sec
+  First byte:	4.3585 sec, 0.3004 sec, 5.1217 sec
 
 Status code distribution:
   [200] 2000 responses
 --- run 3
 Summary:
   Success rate:	100.00%
-  Total:	60.2042 sec
-  Slowest:	5.1200 sec
+  Total:	60.2044 sec
+  Slowest:	5.1201 sec
   Fastest:	0.3004 sec
   Average:	4.3571 sec
-  Requests/sec:	33.2203
+  Requests/sec:	33.2202
 
   Total data:	121.29 KiB
   Size/request:	62 B
@@ -106,33 +106,33 @@ Summary:
 
 Response time histogram:
   0.300 sec [1]    |
-  0.782 sec [145]  |■■■
-  1.264 sec [19]   |
+  0.782 sec [153]  |■■■
+  1.264 sec [18]   |
   1.746 sec [9]    |
-  2.228 sec [20]   |
+  2.228 sec [17]   |
   2.710 sec [9]    |
-  3.192 sec [15]   |
+  3.192 sec [17]   |
   3.674 sec [18]   |
-  4.156 sec [8]    |
-  4.638 sec [214]  |■■■■
-  5.120 sec [1542] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  4.156 sec [10]   |
+  4.638 sec [247]  |■■■■■
+  5.120 sec [1501] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 
 Response time distribution:
-  10.00% in 2.4129 sec
-  25.00% in 4.8130 sec
-  50.00% in 4.8156 sec
+  10.00% in 2.4116 sec
+  25.00% in 4.8101 sec
+  50.00% in 4.8158 sec
   75.00% in 4.8163 sec
-  90.00% in 4.8187 sec
-  95.00% in 5.1164 sec
-  99.00% in 5.1179 sec
-  99.90% in 5.1200 sec
-  99.99% in 5.1200 sec
+  90.00% in 5.1155 sec
+  95.00% in 5.1166 sec
+  99.00% in 5.1175 sec
+  99.90% in 5.1201 sec
+  99.99% in 5.1201 sec
 
 
 Details (average, fastest, slowest):
-  DNS+dialup:	0.0019 sec, 0.0010 sec, 0.0030 sec
+  DNS+dialup:	0.0018 sec, 0.0010 sec, 0.0028 sec
   DNS-lookup:	0.0000 sec, 0.0000 sec, 0.0000 sec
-  First byte:	4.3571 sec, 0.3004 sec, 5.1200 sec
+  First byte:	4.3571 sec, 0.3004 sec, 5.1201 sec
 
 Status code distribution:
   [200] 2000 responses

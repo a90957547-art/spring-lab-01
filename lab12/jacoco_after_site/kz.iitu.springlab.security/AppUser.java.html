@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>AppUser.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-lab-01</a> &gt; <a href="index.source.html" class="el_package">kz.iitu.springlab.security</a> &gt; <span class="el_source">AppUser.java</span></div><h1>AppUser.java</h1><pre class="source lang-java linenums">package kz.iitu.springlab.security;
+
+import jakarta.persistence.*;
+
+import java.util.HashSet;
+import java.util.Set;
+
+@Entity
+@Table(name = &quot;app_user&quot;)
+public class AppUser {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(nullable = false, unique = true, length = 60)
+    private String username;
+
+    @Column(name = &quot;password_hash&quot;, nullable = false)
+    private String passwordHash;
+
+<span class="fc" id="L22">    @Column(nullable = false)</span>
+    private boolean enabled = true;
+
+<span class="fc" id="L25">    @ElementCollection(fetch = FetchType.EAGER)</span>
+    @CollectionTable(name = &quot;user_role&quot;, joinColumns = @JoinColumn(name = &quot;user_id&quot;))
+    @Column(name = &quot;role&quot;, nullable = false, length = 20)
+    private Set&lt;String&gt; roles = new HashSet&lt;&gt;();
+
+<span class="fc" id="L30">    protected AppUser() {</span>
+<span class="fc" id="L31">    }</span>
+
+<span class="nc" id="L33">    public Long getId() { return id; }</span>
+<span class="fc" id="L34">    public String getUsername() { return username; }</span>
+<span class="fc" id="L35">    public String getPasswordHash() { return passwordHash; }</span>
+<span class="fc" id="L36">    public boolean isEnabled() { return enabled; }</span>
+<span class="fc" id="L37">    public Set&lt;String&gt; getRoles() { return roles; }</span>
+
+    public void changePasswordHash(String passwordHash) {
+<span class="fc" id="L40">        this.passwordHash = passwordHash;</span>
+<span class="fc" id="L41">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

@@ -23,41 +23,15 @@
 [INFO] 
 [INFO] --- surefire:3.5.6:test (default-test) @ spring-lab-01 ---
 [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.pom (5.2 kB at 23 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.6/surefire-providers-3.5.6.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.6/surefire-providers-3.5.6.pom (2.5 kB at 102 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.pom (3.1 kB at 118 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.pom (3.2 kB at 119 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.pom (2.8 kB at 129 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.pom (3.0 kB at 138 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.jar
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.jar (35 kB at 1.2 MB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.jar
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.jar
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.jar (18 kB at 568 kB/s)
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar (152 kB at 2.3 MB/s)
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar (256 kB at 3.4 MB/s)
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.jar (208 kB at 2.8 MB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.pom (3.2 kB at 104 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.jar
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.jar (246 kB at 6.5 MB/s)
 [INFO] 
 [INFO] -------------------------------------------------------
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running kz.iitu.springlab.book.BookControllerTest
-13:13:35.637 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookControllerTest]: BookControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-13:13:35.867 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookControllerTest
-13:13:35.871 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookControllerTest]: BookControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-13:13:35.898 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookControllerTest
+13:31:37.511 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookControllerTest]: BookControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:31:37.756 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookControllerTest
+13:31:37.760 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookControllerTest]: BookControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:31:37.775 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookControllerTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -68,32 +42,32 @@
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:13:36.536Z  INFO 8185 --- [spring-lab-01] [           main] k.i.springlab.book.BookControllerTest    : Starting BookControllerTest using Java 21.0.13.1 with PID 8185 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:13:36.537Z  INFO 8185 --- [spring-lab-01] [           main] k.i.springlab.book.BookControllerTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:31:38.417Z  INFO 8037 --- [spring-lab-01] [           main] k.i.springlab.book.BookControllerTest    : Starting BookControllerTest using Java 21.0.13.1 with PID 8037 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:31:38.429Z  INFO 8037 --- [spring-lab-01] [           main] k.i.springlab.book.BookControllerTest    : No active profile set, falling back to 1 default profile: "default"
 Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
 OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
 WARNING: A Java agent has been loaded dynamically (/home/runner/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.11/byte-buddy-agent-1.18.11.jar)
 WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
 WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
 WARNING: Dynamic loading of agents will be disallowed by default in a future release
-2026-12-03T13:13:38.818Z  WARN 8185 --- [spring-lab-01] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
+2026-12-03T13:31:40.919Z  WARN 8037 --- [spring-lab-01] [           main] .s.a.UserDetailsServiceAutoConfiguration : 
 
-Using generated security password: d2d8456e-10a9-4bbf-9a8d-469a0b83a2e1
+Using generated security password: ce20f8ac-0cec-45d6-9ea6-442882927210
 
 This generated password is for development use only. Your security configuration must be updated before running your application in production.
 
-2026-12-03T13:13:38.830Z  INFO 8185 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2026-12-03T13:13:39.082Z  INFO 8185 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
-2026-12-03T13:13:39.502Z  INFO 8185 --- [spring-lab-01] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T13:13:39.502Z  INFO 8185 --- [spring-lab-01] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T13:13:39.505Z  INFO 8185 --- [spring-lab-01] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
-2026-12-03T13:13:39.543Z  INFO 8185 --- [spring-lab-01] [           main] k.i.springlab.book.BookControllerTest    : Started BookControllerTest in 3.545 seconds (process running for 5.354)
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.798 s -- in kz.iitu.springlab.book.BookControllerTest
+2026-12-03T13:31:40.942Z  INFO 8037 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-03T13:31:41.221Z  INFO 8037 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-03T13:31:41.708Z  INFO 8037 --- [spring-lab-01] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T13:31:41.709Z  INFO 8037 --- [spring-lab-01] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T13:31:41.711Z  INFO 8037 --- [spring-lab-01] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-03T13:31:41.755Z  INFO 8037 --- [spring-lab-01] [           main] k.i.springlab.book.BookControllerTest    : Started BookControllerTest in 3.864 seconds (process running for 5.721)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.261 s -- in kz.iitu.springlab.book.BookControllerTest
 [INFO] Running kz.iitu.springlab.book.BookServiceSecurityTest
-2026-12-03T13:13:40.128Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookServiceSecurityTest]: BookServiceSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:40.138Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookServiceSecurityTest
-2026-12-03T13:13:40.142Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookServiceSecurityTest]: BookServiceSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:40.171Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookServiceSecurityTest
+2026-12-03T13:31:42.453Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookServiceSecurityTest]: BookServiceSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:42.459Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookServiceSecurityTest
+2026-12-03T13:31:42.463Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.book.BookServiceSecurityTest]: BookServiceSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:42.472Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.book.BookServiceSecurityTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -104,63 +78,63 @@ This generated password is for development use only. Your security configuration
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:13:40.247Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.book.BookServiceSecurityTest       : Starting BookServiceSecurityTest using Java 21.0.13.1 with PID 8185 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:13:40.248Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.book.BookServiceSecurityTest       : No active profile set, falling back to 1 default profile: "default"
-2026-12-03T13:13:40.921Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2026-12-03T13:13:40.923Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-03T13:13:40.973Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 6 JPA repository interfaces.
-2026-12-03T13:13:41.558Z  INFO 8185 --- [spring-lab-01] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
-2026-12-03T13:13:41.561Z  INFO 8185 --- [spring-lab-01] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
-2026-12-03T13:13:41.595Z  INFO 8185 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
-2026-12-03T13:13:42.526Z  INFO 8185 --- [spring-lab-01] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
-2026-12-03T13:13:42.529Z  INFO 8185 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
-2026-12-03T13:13:42.555Z  INFO 8185 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+2026-12-03T13:31:42.555Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.book.BookServiceSecurityTest       : Starting BookServiceSecurityTest using Java 21.0.13.1 with PID 8037 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:31:42.556Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.book.BookServiceSecurityTest       : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:31:43.197Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-03T13:31:43.198Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T13:31:43.256Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 6 JPA repository interfaces.
+2026-12-03T13:31:43.798Z  INFO 8037 --- [spring-lab-01] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-03T13:31:43.800Z  INFO 8037 --- [spring-lab-01] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-03T13:31:43.821Z  INFO 8037 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-03T13:31:44.643Z  INFO 8037 --- [spring-lab-01] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+2026-12-03T13:31:44.646Z  INFO 8037 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-03T13:31:44.665Z  INFO 8037 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
   Server Version: 29.4.2
   API Version: 1.54
   Operating System: Ubuntu 26.04.1 LTS
   Total Memory: 15983 MB
-2026-12-03T13:13:42.748Z  INFO 8185 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Pulling docker image: testcontainers/ryuk:0.14.0. Please be patient; this may take some time but only needs to be done once.
-2026-12-03T13:13:43.473Z  INFO 8185 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Starting to pull image
-2026-12-03T13:13:43.495Z  INFO 8185 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  0 downloaded,  0 extracted, (0 bytes/0 bytes)
-2026-12-03T13:13:43.813Z  INFO 8185 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  1 pending,  1 downloaded,  0 extracted, (0 bytes/? MB)
-2026-12-03T13:13:43.814Z  INFO 8185 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  2 downloaded,  0 extracted, (0 bytes/0 bytes)
-2026-12-03T13:13:43.815Z  INFO 8185 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  2 downloaded,  1 extracted, (0 bytes/0 bytes)
-2026-12-03T13:13:43.816Z  INFO 8185 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  2 downloaded,  2 extracted, (0 bytes/0 bytes)
-2026-12-03T13:13:43.817Z  INFO 8185 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Image testcontainers/ryuk:0.14.0 pull took PT1.068124167S
-2026-12-03T13:13:43.868Z  INFO 8185 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
-2026-12-03T13:13:43.982Z  INFO 8185 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 6fd6c3544246711e1caad842e8b30c73413f136e51da0012f7764c43b1636835
-2026-12-03T13:13:44.253Z  INFO 8185 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.385212068S
-2026-12-03T13:13:44.258Z  INFO 8185 --- [spring-lab-01] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
-2026-12-03T13:13:44.258Z  INFO 8185 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
-2026-12-03T13:13:44.259Z  INFO 8185 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
-2026-12-03T13:13:44.259Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
-2026-12-03T13:13:44.433Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: b9488f8d8d43a63c3ecca6370eaa970ba5759e0ba0e1e0f27730b1bddf101e9d
-2026-12-03T13:13:45.937Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT1.677958738S
-2026-12-03T13:13:45.938Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32769/test?loggerLevel=OFF)
-2026-12-03T13:13:46.403Z  INFO 8185 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32769/test?loggerLevel=OFF (PostgreSQL 17.12)
-2026-12-03T13:13:46.458Z  INFO 8185 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
-2026-12-03T13:13:46.463Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.019s)
-2026-12-03T13:13:46.474Z  INFO 8185 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
-2026-12-03T13:13:46.558Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
-2026-12-03T13:13:46.566Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
-2026-12-03T13:13:46.592Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
-2026-12-03T13:13:46.604Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
-2026-12-03T13:13:46.622Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
-2026-12-03T13:13:46.633Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
-2026-12-03T13:13:46.650Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
-2026-12-03T13:13:46.660Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
-2026-12-03T13:13:46.671Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
-2026-12-03T13:13:46.678Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
-2026-12-03T13:13:46.687Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
-2026-12-03T13:13:46.695Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - popular book"
-2026-12-03T13:13:46.704Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 11 migrations to schema "public", now at version v11 (execution time 00:00.061s)
-2026-12-03T13:13:46.825Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-03T13:13:46.912Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
-2026-12-03T13:13:47.218Z  INFO 8185 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-03T13:13:47.274Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-03T13:13:47.296Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3e9a7c8d
-2026-12-03T13:13:47.297Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-03T13:13:47.368Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-03T13:31:44.832Z  INFO 8037 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Pulling docker image: testcontainers/ryuk:0.14.0. Please be patient; this may take some time but only needs to be done once.
+2026-12-03T13:31:45.621Z  INFO 8037 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Starting to pull image
+2026-12-03T13:31:45.642Z  INFO 8037 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  0 downloaded,  0 extracted, (0 bytes/0 bytes)
+2026-12-03T13:31:45.989Z  INFO 8037 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  1 pending,  1 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03T13:31:45.990Z  INFO 8037 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  1 pending,  1 downloaded,  1 extracted, (0 bytes/? MB)
+2026-12-03T13:31:46.019Z  INFO 8037 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  2 downloaded,  1 extracted, (0 bytes/0 bytes)
+2026-12-03T13:31:46.019Z  INFO 8037 --- [spring-lab-01] [tream-379213951] tc.testcontainers/ryuk:0.14.0            : Pulling image layers:  0 pending,  2 downloaded,  2 extracted, (0 bytes/0 bytes)
+2026-12-03T13:31:46.020Z  INFO 8037 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Image testcontainers/ryuk:0.14.0 pull took PT1.187421644S
+2026-12-03T13:31:46.069Z  INFO 8037 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-03T13:31:46.187Z  INFO 8037 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 8b1a81a87dd0d3ed09ac794ca4329cfbac1e98707f04adbea0961a4663ed88b6
+2026-12-03T13:31:46.482Z  INFO 8037 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.412797746S
+2026-12-03T13:31:46.486Z  INFO 8037 --- [spring-lab-01] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-03T13:31:46.487Z  INFO 8037 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-03T13:31:46.487Z  INFO 8037 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-03T13:31:46.488Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
+2026-12-03T13:31:46.525Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: f529ef6f8599271e87f0b1c47bb58e13ff6eec1cc96b9de163693d6b4cf34ee1
+2026-12-03T13:31:48.020Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT1.532143914S
+2026-12-03T13:31:48.021Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32769/test?loggerLevel=OFF)
+2026-12-03T13:31:48.522Z  INFO 8037 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32769/test?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-03T13:31:48.599Z  INFO 8037 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-03T13:31:48.603Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.025s)
+2026-12-03T13:31:48.619Z  INFO 8037 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-03T13:31:48.679Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-03T13:31:48.687Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
+2026-12-03T13:31:48.715Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
+2026-12-03T13:31:48.727Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
+2026-12-03T13:31:48.745Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
+2026-12-03T13:31:48.762Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
+2026-12-03T13:31:48.782Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
+2026-12-03T13:31:48.792Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
+2026-12-03T13:31:48.802Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
+2026-12-03T13:31:48.810Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
+2026-12-03T13:31:48.823Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
+2026-12-03T13:31:48.832Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - popular book"
+2026-12-03T13:31:48.843Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 11 migrations to schema "public", now at version v11 (execution time 00:00.071s)
+2026-12-03T13:31:48.977Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T13:31:49.058Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-03T13:31:49.384Z  INFO 8037 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T13:31:49.427Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T13:31:49.459Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7b9624ed
+2026-12-03T13:31:49.461Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T13:31:49.559Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:32769/test?loggerLevel=OFF]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
@@ -172,24 +146,24 @@ This generated password is for development use only. Your security configuration
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-03T13:13:48.345Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-03T13:13:48.393Z  INFO 8185 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-03T13:13:48.511Z  INFO 8185 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-03T13:13:49.116Z  INFO 8185 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
-2026-12-03T13:13:49.210Z  INFO 8185 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
-2026-12-03T13:13:49.945Z  INFO 8185 --- [spring-lab-01] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
-2026-12-03T13:13:50.019Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.book.BookServiceSecurityTest       : Started BookServiceSecurityTest in 9.834 seconds (process running for 15.83)
-2026-12-03T13:13:50.054Z  INFO 8185 --- [spring-lab-01] [        sched-1] k.i.s.popular.PopularBooksRefreshJob     : popular books refreshed: 4 rows in 18 ms (thread sched-1)
-2026-12-03T13:13:50.624Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select count(*) from book b1_0 where b1_0.id=?
-[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.52 s -- in kz.iitu.springlab.book.BookServiceSecurityTest
+2026-12-03T13:31:50.552Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T13:31:50.602Z  INFO 8037 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:31:50.701Z  INFO 8037 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T13:31:51.258Z  INFO 8037 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-12-03T13:31:51.338Z  INFO 8037 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-03T13:31:52.050Z  INFO 8037 --- [spring-lab-01] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-03T13:31:52.148Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.book.BookServiceSecurityTest       : Started BookServiceSecurityTest in 9.663 seconds (process running for 16.114)
+2026-12-03T13:31:52.177Z  INFO 8037 --- [spring-lab-01] [        sched-1] k.i.s.popular.PopularBooksRefreshJob     : popular books refreshed: 4 rows in 11 ms (thread sched-1)
+2026-12-03T13:31:52.766Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select count(*) from book b1_0 where b1_0.id=?
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.33 s -- in kz.iitu.springlab.book.BookServiceSecurityTest
 [INFO] Running kz.iitu.springlab.security.PasswordEncodingTest
-new hash of user123: {argon2}$argon2id$v=19$m=16384,t=2,p=1$OpN5qU6l7Ue8Sp4xKU+udA$F3vWRLsAAAm4HKZBQre7VZ7mFgR5e/WbLayHp4eGJDo (105 characters)
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.496 s -- in kz.iitu.springlab.security.PasswordEncodingTest
+new hash of user123: {argon2}$argon2id$v=19$m=16384,t=2,p=1$r4YiuT1jdNkDkpL9+yuFow$gIh0fFVpawsmx8H4G5fxP5mKnssPBcIq+mdjYGtT9RI (105 characters)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.453 s -- in kz.iitu.springlab.security.PasswordEncodingTest
 [INFO] Running kz.iitu.springlab.review.ReviewRepositoryTest
-2026-12-03T13:13:51.143Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.review.ReviewRepositoryTest]: ReviewRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:51.169Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.review.ReviewRepositoryTest
-2026-12-03T13:13:51.169Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.review.ReviewRepositoryTest]: ReviewRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:51.181Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.review.ReviewRepositoryTest
+2026-12-03T13:31:53.242Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.review.ReviewRepositoryTest]: ReviewRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:53.268Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.review.ReviewRepositoryTest
+2026-12-03T13:31:53.269Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.review.ReviewRepositoryTest]: ReviewRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:53.280Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.review.ReviewRepositoryTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -200,38 +174,38 @@ new hash of user123: {argon2}$argon2id$v=19$m=16384,t=2,p=1$OpN5qU6l7Ue8Sp4xKU+u
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:13:51.210Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.review.ReviewRepositoryTest        : Starting ReviewRepositoryTest using Java 21.0.13.1 with PID 8185 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:13:51.210Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.review.ReviewRepositoryTest        : No active profile set, falling back to 1 default profile: "default"
-2026-12-03T13:13:51.267Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2026-12-03T13:13:51.267Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-03T13:13:51.277Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 6 JPA repository interfaces.
-2026-12-03T13:13:51.302Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
-2026-12-03T13:13:51.560Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: 935a48fbfa3c62cc157b4f00293d49b4ea2450913e83a04e6e6eae0d91338f80
-2026-12-03T13:13:53.224Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT1.921756258S
-2026-12-03T13:13:53.224Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32770/test?loggerLevel=OFF)
-2026-12-03T13:13:53.297Z  INFO 8185 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32770/test?loggerLevel=OFF (PostgreSQL 17.12)
-2026-12-03T13:13:53.311Z  INFO 8185 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
-2026-12-03T13:13:53.312Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.003s)
-2026-12-03T13:13:53.318Z  INFO 8185 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
-2026-12-03T13:13:53.342Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
-2026-12-03T13:13:53.345Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
-2026-12-03T13:13:53.361Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
-2026-12-03T13:13:53.370Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
-2026-12-03T13:13:53.385Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
-2026-12-03T13:13:53.393Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
-2026-12-03T13:13:53.407Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
-2026-12-03T13:13:53.413Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
-2026-12-03T13:13:53.420Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
-2026-12-03T13:13:53.426Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
-2026-12-03T13:13:53.434Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
-2026-12-03T13:13:53.439Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - popular book"
-2026-12-03T13:13:53.444Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 11 migrations to schema "public", now at version v11 (execution time 00:00.051s)
-2026-12-03T13:13:53.462Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-03T13:13:53.480Z  INFO 8185 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-03T13:13:53.480Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
-2026-12-03T13:13:53.488Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@5e533e66
-2026-12-03T13:13:53.489Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
-2026-12-03T13:13:53.495Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-03T13:31:53.313Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.review.ReviewRepositoryTest        : Starting ReviewRepositoryTest using Java 21.0.13.1 with PID 8037 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:31:53.313Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.review.ReviewRepositoryTest        : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:31:53.379Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-03T13:31:53.380Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T13:31:53.390Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 6 JPA repository interfaces.
+2026-12-03T13:31:53.421Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
+2026-12-03T13:31:53.537Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: d0c7a0fe8c6eebddaa38aa213922e93cdb6911a5185f1e884485dd4fd8578274
+2026-12-03T13:31:55.103Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT1.681989461S
+2026-12-03T13:31:55.104Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32770/test?loggerLevel=OFF)
+2026-12-03T13:31:55.188Z  INFO 8037 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32770/test?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-03T13:31:55.207Z  INFO 8037 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-03T13:31:55.207Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.005s)
+2026-12-03T13:31:55.214Z  INFO 8037 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-03T13:31:55.235Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-03T13:31:55.238Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
+2026-12-03T13:31:55.255Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
+2026-12-03T13:31:55.265Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
+2026-12-03T13:31:55.278Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
+2026-12-03T13:31:55.286Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
+2026-12-03T13:31:55.300Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
+2026-12-03T13:31:55.307Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
+2026-12-03T13:31:55.314Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
+2026-12-03T13:31:55.320Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
+2026-12-03T13:31:55.328Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
+2026-12-03T13:31:55.335Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - popular book"
+2026-12-03T13:31:55.341Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 11 migrations to schema "public", now at version v11 (execution time 00:00.051s)
+2026-12-03T13:31:55.355Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T13:31:55.371Z  INFO 8037 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T13:31:55.372Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-03T13:31:55.382Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@7d93c1e9
+2026-12-03T13:31:55.383Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-03T13:31:55.391Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:32770/test?loggerLevel=OFF]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
@@ -243,100 +217,94 @@ new hash of user123: {argon2}$argon2id$v=19$m=16384,t=2,p=1$OpN5qU6l7Ue8Sp4xKU+u
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-03T13:13:53.546Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-03T13:13:53.564Z  INFO 8185 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-03T13:13:53.614Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.review.ReviewRepositoryTest        : Started ReviewRepositoryTest in 2.425 seconds (process running for 19.425)
-2026-12-03T13:13:53.652Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T13:31:55.453Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T13:31:55.475Z  INFO 8037 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:31:55.527Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.review.ReviewRepositoryTest        : Started ReviewRepositoryTest in 2.237 seconds (process running for 19.493)
+2026-12-03T13:31:55.563Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
 Hibernate: insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
-2026-12-03T13:13:53.664Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T13:31:55.574Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
 Hibernate: insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
-2026-12-03T13:13:53.665Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
+2026-12-03T13:31:55.577Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
 Hibernate: insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
-2026-12-03T13:13:53.668Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
+2026-12-03T13:31:55.581Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
 Hibernate: insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
-2026-12-03T13:13:53.723Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id,r1_0.book_id,r1_0.comment,r1_0.created_at,r1_0.rating,r1_0.reader from review r1_0 where r1_0.book_id=? order by r1_0.created_at desc
+2026-12-03T13:31:55.656Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id,r1_0.book_id,r1_0.comment,r1_0.created_at,r1_0.rating,r1_0.reader from review r1_0 where r1_0.book_id=? order by r1_0.created_at desc
 Hibernate: select r1_0.id,r1_0.book_id,r1_0.comment,r1_0.created_at,r1_0.rating,r1_0.reader from review r1_0 where r1_0.book_id=? order by r1_0.created_at desc
-2026-12-03T13:13:53.789Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id from review r1_0 where r1_0.book_id=? and r1_0.reader=? fetch first ? rows only
+2026-12-03T13:31:55.712Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id from review r1_0 where r1_0.book_id=? and r1_0.reader=? fetch first ? rows only
 Hibernate: select r1_0.id from review r1_0 where r1_0.book_id=? and r1_0.reader=? fetch first ? rows only
-2026-12-03T13:13:53.794Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id from review r1_0 where r1_0.book_id=? and r1_0.reader=? fetch first ? rows only
+2026-12-03T13:31:55.715Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id from review r1_0 where r1_0.book_id=? and r1_0.reader=? fetch first ? rows only
 Hibernate: select r1_0.id from review r1_0 where r1_0.book_id=? and r1_0.reader=? fetch first ? rows only
-2026-12-03T13:13:53.810Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T13:31:55.724Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
 Hibernate: insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
-2026-12-03T13:13:53.811Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
+2026-12-03T13:31:55.726Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
 Hibernate: insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
-2026-12-03T13:13:53.813Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
+2026-12-03T13:31:55.727Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
 Hibernate: insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
-2026-12-03T13:13:53.814Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
+2026-12-03T13:31:55.728Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
 Hibernate: insert into review (book_id,comment,created_at,rating,reader) values (?,?,?,?,?)
-2026-12-03T13:13:53.816Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id,r1_0.book_id,r1_0.comment,r1_0.created_at,r1_0.rating,r1_0.reader from review r1_0 where r1_0.book_id=? order by r1_0.created_at desc
+2026-12-03T13:31:55.731Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select r1_0.id,r1_0.book_id,r1_0.comment,r1_0.created_at,r1_0.rating,r1_0.reader from review r1_0 where r1_0.book_id=? order by r1_0.created_at desc
 Hibernate: select r1_0.id,r1_0.book_id,r1_0.comment,r1_0.created_at,r1_0.rating,r1_0.reader from review r1_0 where r1_0.book_id=? order by r1_0.created_at desc
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.681 s -- in kz.iitu.springlab.review.ReviewRepositoryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.499 s -- in kz.iitu.springlab.review.ReviewRepositoryTest
 [INFO] Running kz.iitu.springlab.review.ReviewServiceTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.302 s -- in kz.iitu.springlab.review.ReviewServiceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.308 s -- in kz.iitu.springlab.review.ReviewServiceTest
 [INFO] Running kz.iitu.springlab.review.ReviewServiceBlankCommentTest
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceBlankCommentTest
-[ERROR] kz.iitu.springlab.review.ReviewServiceBlankCommentTest.aMissingOrBlankCommentIsStoredAsNoComment -- Time elapsed: 0.007 s <<< ERROR!
-java.lang.NullPointerException: Cannot invoke "java.lang.Long.longValue()" because the return value of "kz.iitu.springlab.book.Book.getId()" is null
-	at kz.iitu.springlab.review.ReviewResponse.of(ReviewResponse.java:8)
-	at kz.iitu.springlab.review.ReviewService.add(ReviewService.java:47)
-	at kz.iitu.springlab.review.ReviewServiceBlankCommentTest.aMissingOrBlankCommentIsStoredAsNoComment(ReviewServiceBlankCommentTest.java:41)
-
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in kz.iitu.springlab.review.ReviewServiceBlankCommentTest
 [INFO] Running kz.iitu.springlab.account.TransferServiceTest
-2026-12-03T13:13:54.143Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.153Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
-2026-12-03T13:13:54.154Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.158Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
-2026-12-03T13:13:54.175Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.178Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.190Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.199Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
-2026-12-03T13:13:54.210Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.211Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.218Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
-2026-12-03T13:13:54.227Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.235Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.236Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.238Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
-2026-12-03T13:13:54.239Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.100 s -- in kz.iitu.springlab.account.TransferServiceTest
+2026-12-03T13:31:56.062Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.072Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
+2026-12-03T13:31:56.073Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.077Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
+2026-12-03T13:31:56.114Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.116Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.132Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.142Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
+2026-12-03T13:31:56.158Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.159Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.168Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
+2026-12-03T13:31:56.179Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.190Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.192Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.194Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
+2026-12-03T13:31:56.195Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 s -- in kz.iitu.springlab.account.TransferServiceTest
 [INFO] Running kz.iitu.springlab.account.PropagationTest
-2026-12-03T13:13:54.244Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.249Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
-2026-12-03T13:13:54.249Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.253Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
-2026-12-03T13:13:54.259Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.265Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
-2026-12-03T13:13:54.274Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.276Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in kz.iitu.springlab.account.PropagationTest
+2026-12-03T13:31:56.204Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.210Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
+2026-12-03T13:31:56.211Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.215Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
+2026-12-03T13:31:56.224Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.230Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T13:31:56.241Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.245Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in kz.iitu.springlab.account.PropagationTest
 [INFO] Running kz.iitu.springlab.account.OptimisticLockingTest
-2026-12-03T13:13:54.285Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.290Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
-2026-12-03T13:13:54.290Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.293Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
-2026-12-03T13:13:54.300Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.302Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.305Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
-2026-12-03T13:13:54.306Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
+2026-12-03T13:31:56.256Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.261Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
+2026-12-03T13:31:56.262Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.266Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
+2026-12-03T13:31:56.276Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.282Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.288Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.290Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update accounts set balance=?,owner_name=?,status=?,version=? where id=? and version=?
 first commit: balance 900.00, version 2 -> 3
-2026-12-03T13:13:54.308Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
+2026-12-03T13:31:56.293Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.balance,a1_0.owner_name,a1_0.status,a1_0.version from accounts a1_0 where a1_0.id=?
 second commit rejected: ObjectOptimisticLockingFailureException - Row was already updated or deleted by another transaction for entity [kz.iitu.springlab.account.Account with id '1']
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in kz.iitu.springlab.account.OptimisticLockingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 s -- in kz.iitu.springlab.account.OptimisticLockingTest
 [INFO] Running kz.iitu.springlab.account.IsolationTest
-2026-12-03T13:13:54.323Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.327Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
-2026-12-03T13:13:54.327Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.330Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
+2026-12-03T13:31:56.312Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.317Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
+2026-12-03T13:31:56.318Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.322Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
 database: PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
 READ_COMMITTED: first read 1000.00, second read 777.00
 database: PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
 REPEATABLE_READ: first read 1000.00, second read 1000.00
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in kz.iitu.springlab.account.IsolationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in kz.iitu.springlab.account.IsolationTest
 [INFO] Running kz.iitu.springlab.account.SchemaVersioningTest
-2026-12-03T13:13:54.363Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.368Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
-2026-12-03T13:13:54.368Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.373Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
+2026-12-03T13:31:56.354Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.361Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
+2026-12-03T13:31:56.362Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.365Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
 1 create author and book true
 2 seed catalogue true
 3 create review true
@@ -348,23 +316,23 @@ REPEATABLE_READ: first read 1000.00, second read 1000.00
 9 create audit log true
 10 index accounts owner name true
 11 popular book true
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in kz.iitu.springlab.account.SchemaVersioningTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.046 s -- in kz.iitu.springlab.account.SchemaVersioningTest
 [INFO] Running kz.iitu.springlab.author.AuthorCacheTest
-2026-12-03T13:13:54.403Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.author.AuthorCacheTest]: AuthorCacheTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.411Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.author.AuthorCacheTest
-2026-12-03T13:13:54.411Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.author.AuthorCacheTest]: AuthorCacheTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.415Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.author.AuthorCacheTest
-2026-12-03T13:13:54.426Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
-2026-12-03T13:13:54.439Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
-2026-12-03T13:13:54.443Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
-2026-12-03T13:13:54.445Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update author set country=?,name=? where id=?
-2026-12-03T13:13:54.446Z DEBUG 8185 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in kz.iitu.springlab.author.AuthorCacheTest
+2026-12-03T13:31:56.401Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.author.AuthorCacheTest]: AuthorCacheTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.410Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.author.AuthorCacheTest
+2026-12-03T13:31:56.411Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.author.AuthorCacheTest]: AuthorCacheTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.415Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.author.AuthorCacheTest
+2026-12-03T13:31:56.425Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T13:31:56.435Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T13:31:56.440Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T13:31:56.442Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : update author set country=?,name=? where id=?
+2026-12-03T13:31:56.444Z DEBUG 8037 --- [spring-lab-01] [           main] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in kz.iitu.springlab.author.AuthorCacheTest
 [INFO] Running kz.iitu.springlab.integration.BookApiIntegrationTest
-2026-12-03T13:13:54.452Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.integration.BookApiIntegrationTest]: BookApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.459Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.integration.BookApiIntegrationTest
-2026-12-03T13:13:54.460Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.integration.BookApiIntegrationTest]: BookApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:54.463Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.integration.BookApiIntegrationTest
+2026-12-03T13:31:56.451Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.integration.BookApiIntegrationTest]: BookApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.459Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.integration.BookApiIntegrationTest
+2026-12-03T13:31:56.459Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.integration.BookApiIntegrationTest]: BookApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:31:56.464Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.integration.BookApiIntegrationTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -375,42 +343,42 @@ REPEATABLE_READ: first read 1000.00, second read 1000.00
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:13:54.584Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.i.BookApiIntegrationTest           : Starting BookApiIntegrationTest using Java 21.0.13.1 with PID 8185 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:13:54.584Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.i.BookApiIntegrationTest           : No active profile set, falling back to 1 default profile: "default"
-2026-12-03T13:13:54.739Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2026-12-03T13:13:54.739Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-03T13:13:54.747Z  INFO 8185 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 6 JPA repository interfaces.
-2026-12-03T13:13:54.989Z  INFO 8185 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
-2026-12-03T13:13:55.019Z  INFO 8185 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-03T13:13:55.020Z  INFO 8185 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-12-03T13:13:55.063Z  INFO 8185 --- [spring-lab-01] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 478 ms
-2026-12-03T13:13:55.169Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
-2026-12-03T13:13:55.307Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: 8ed55a5fabb4660c31bdafc58ec1900674163027ab1599a153ddf1b4867d712a
-2026-12-03T13:13:57.051Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT1.882413358S
-2026-12-03T13:13:57.052Z  INFO 8185 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32771/test?loggerLevel=OFF)
-2026-12-03T13:13:57.123Z  INFO 8185 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32771/test?loggerLevel=OFF (PostgreSQL 17.12)
-2026-12-03T13:13:57.135Z  INFO 8185 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
-2026-12-03T13:13:57.136Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.004s)
-2026-12-03T13:13:57.142Z  INFO 8185 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
-2026-12-03T13:13:57.163Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
-2026-12-03T13:13:57.165Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
-2026-12-03T13:13:57.179Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
-2026-12-03T13:13:57.186Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
-2026-12-03T13:13:57.197Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
-2026-12-03T13:13:57.204Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
-2026-12-03T13:13:57.218Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
-2026-12-03T13:13:57.223Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
-2026-12-03T13:13:57.230Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
-2026-12-03T13:13:57.234Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
-2026-12-03T13:13:57.240Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
-2026-12-03T13:13:57.245Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - popular book"
-2026-12-03T13:13:57.249Z  INFO 8185 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 11 migrations to schema "public", now at version v11 (execution time 00:00.042s)
-2026-12-03T13:13:57.264Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-03T13:13:57.276Z  INFO 8185 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-03T13:13:57.276Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
-2026-12-03T13:13:57.283Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@237efc27
-2026-12-03T13:13:57.283Z  INFO 8185 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
-2026-12-03T13:13:57.289Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-03T13:31:56.556Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.i.BookApiIntegrationTest           : Starting BookApiIntegrationTest using Java 21.0.13.1 with PID 8037 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:31:56.556Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.i.BookApiIntegrationTest           : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:31:56.704Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-03T13:31:56.704Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T13:31:56.713Z  INFO 8037 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 6 JPA repository interfaces.
+2026-12-03T13:31:56.921Z  INFO 8037 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-03T13:31:56.938Z  INFO 8037 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T13:31:56.938Z  INFO 8037 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-03T13:31:56.981Z  INFO 8037 --- [spring-lab-01] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 423 ms
+2026-12-03T13:31:57.074Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
+2026-12-03T13:31:57.178Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine is starting: 7aed309894c91119a3525794686b62c6d74ce315441f5c1072e3764750f0a238
+2026-12-03T13:31:58.665Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container postgres:17-alpine started in PT1.591412272S
+2026-12-03T13:31:58.666Z  INFO 8037 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:32771/test?loggerLevel=OFF)
+2026-12-03T13:31:58.738Z  INFO 8037 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:32771/test?loggerLevel=OFF (PostgreSQL 17.12)
+2026-12-03T13:31:58.752Z  INFO 8037 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-03T13:31:58.753Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.005s)
+2026-12-03T13:31:58.759Z  INFO 8037 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-03T13:31:58.779Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-03T13:31:58.781Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
+2026-12-03T13:31:58.795Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
+2026-12-03T13:31:58.803Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
+2026-12-03T13:31:58.815Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
+2026-12-03T13:31:58.822Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
+2026-12-03T13:31:58.835Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
+2026-12-03T13:31:58.841Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
+2026-12-03T13:31:58.848Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
+2026-12-03T13:31:58.853Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
+2026-12-03T13:31:58.860Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
+2026-12-03T13:31:58.866Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "11 - popular book"
+2026-12-03T13:31:58.871Z  INFO 8037 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 11 migrations to schema "public", now at version v11 (execution time 00:00.046s)
+2026-12-03T13:31:58.887Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T13:31:58.899Z  INFO 8037 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T13:31:58.900Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-03T13:31:58.907Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@27023114
+2026-12-03T13:31:58.907Z  INFO 8037 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-03T13:31:58.912Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:32771/test?loggerLevel=OFF]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
@@ -422,64 +390,60 @@ REPEATABLE_READ: first read 1000.00, second read 1000.00
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-03T13:13:57.337Z  INFO 8185 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-03T13:13:57.355Z  INFO 8185 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-03T13:13:57.504Z  INFO 8185 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
-2026-12-03T13:13:57.543Z  INFO 8185 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
-2026-12-03T13:13:57.668Z  INFO 8185 --- [spring-lab-01] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
-2026-12-03T13:13:57.699Z  INFO 8185 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 38263 (http) with context path '/'
-2026-12-03T13:13:57.704Z  INFO 8185 --- [spring-lab-01] [           main] k.i.s.i.BookApiIntegrationTest           : Started BookApiIntegrationTest in 3.142 seconds (process running for 23.514)
-2026-12-03T13:13:57.713Z  INFO 8185 --- [spring-lab-01] [        sched-1] k.i.s.popular.PopularBooksRefreshJob     : popular books refreshed: 4 rows in 8 ms (thread sched-1)
-2026-12-03T13:13:57.786Z  INFO 8185 --- [spring-lab-01] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-03T13:13:57.787Z  INFO 8185 --- [spring-lab-01] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-03T13:13:57.788Z  INFO 8185 --- [spring-lab-01] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-12-03T13:13:57.842Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
-2026-12-03T13:13:57.857Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
-2026-12-03T13:13:57.952Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
-2026-12-03T13:13:57.953Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
-2026-12-03T13:13:57.954Z  INFO 8185 --- [spring-lab-01] [o-auto-1-exec-1] k.i.s.s.DatabaseUserDetailsService       : password of 'admin' re-encoded: {bcrypt} -> {argon2}
-2026-12-03T13:13:57.958Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : update app_user set enabled=?,password_hash=?,username=? where id=?
-2026-12-03T13:13:57.979Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0
-2026-12-03T13:13:58.334Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
-2026-12-03T13:13:58.335Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
-2026-12-03T13:13:58.375Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
-2026-12-03T13:13:58.377Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
-2026-12-03T13:13:58.379Z  INFO 8185 --- [spring-lab-01] [o-auto-1-exec-2] k.i.springlab.book.BookRestController    : book 7 created on http-nio-auto-1-exec-2
-2026-12-03T13:13:58.382Z  INFO 8185 --- [spring-lab-01] [        async-1] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 7 on async-1
-2026-12-03T13:13:58.393Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-3] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
-2026-12-03T13:13:58.394Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-3] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
-2026-12-03T13:13:58.442Z DEBUG 8185 --- [spring-lab-01] [o-auto-1-exec-3] org.hibernate.SQL                        : select b1_0.id,a1_0.id,a1_0.country,a1_0.name,b1_0.available,b1_0.genre,b1_0.title,b1_0.year from book b1_0 left join author a1_0 on a1_0.id=b1_0.author_id order by b1_0.id
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.028 s -- in kz.iitu.springlab.integration.BookApiIntegrationTest
+2026-12-03T13:31:58.967Z  INFO 8037 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T13:31:58.987Z  INFO 8037 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:31:59.138Z  INFO 8037 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-12-03T13:31:59.183Z  INFO 8037 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-03T13:31:59.323Z  INFO 8037 --- [spring-lab-01] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-03T13:31:59.351Z  INFO 8037 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 40215 (http) with context path '/'
+2026-12-03T13:31:59.355Z  INFO 8037 --- [spring-lab-01] [           main] k.i.s.i.BookApiIntegrationTest           : Started BookApiIntegrationTest in 2.82 seconds (process running for 23.322)
+2026-12-03T13:31:59.363Z  INFO 8037 --- [spring-lab-01] [        sched-1] k.i.s.popular.PopularBooksRefreshJob     : popular books refreshed: 4 rows in 7 ms (thread sched-1)
+2026-12-03T13:31:59.436Z  INFO 8037 --- [spring-lab-01] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T13:31:59.436Z  INFO 8037 --- [spring-lab-01] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T13:31:59.438Z  INFO 8037 --- [spring-lab-01] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-03T13:31:59.486Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T13:31:59.498Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T13:31:59.598Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T13:31:59.600Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T13:31:59.601Z  INFO 8037 --- [spring-lab-01] [o-auto-1-exec-1] k.i.s.s.DatabaseUserDetailsService       : password of 'admin' re-encoded: {bcrypt} -> {argon2}
+2026-12-03T13:31:59.605Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : update app_user set enabled=?,password_hash=?,username=? where id=?
+2026-12-03T13:31:59.629Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-1] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0
+2026-12-03T13:31:59.987Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T13:31:59.988Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T13:32:00.034Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T13:32:00.036Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-2] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T13:32:00.038Z  INFO 8037 --- [spring-lab-01] [o-auto-1-exec-2] k.i.springlab.book.BookRestController    : book 7 created on http-nio-auto-1-exec-2
+2026-12-03T13:32:00.041Z  INFO 8037 --- [spring-lab-01] [        async-1] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 7 on async-1
+2026-12-03T13:32:00.051Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-3] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T13:32:00.052Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-3] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T13:32:00.103Z DEBUG 8037 --- [spring-lab-01] [o-auto-1-exec-3] org.hibernate.SQL                        : select b1_0.id,a1_0.id,a1_0.country,a1_0.name,b1_0.available,b1_0.genre,b1_0.title,b1_0.year from book b1_0 left join author a1_0 on a1_0.id=b1_0.author_id order by b1_0.id
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.691 s -- in kz.iitu.springlab.integration.BookApiIntegrationTest
 [INFO] Running kz.iitu.springlab.SpringLab01ApplicationTests
-2026-12-03T13:13:58.481Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SpringLab01ApplicationTests]: SpringLab01ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:58.486Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SpringLab01ApplicationTests
-2026-12-03T13:13:58.487Z  INFO 8185 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SpringLab01ApplicationTests]: SpringLab01ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:13:58.490Z  INFO 8185 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SpringLab01ApplicationTests
-2026-12-03T13:14:00.386Z DEBUG 8185 --- [spring-lab-01] [        async-1] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
-2026-12-03T13:14:00.388Z  INFO 8185 --- [spring-lab-01] [        async-1] kz.iitu.springlab.audit.AuditLogWriter   : audit row 1 written on async-1
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.913 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
+2026-12-03T13:32:00.143Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SpringLab01ApplicationTests]: SpringLab01ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:32:00.149Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SpringLab01ApplicationTests
+2026-12-03T13:32:00.150Z  INFO 8037 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.SpringLab01ApplicationTests]: SpringLab01ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:32:00.153Z  INFO 8037 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.SpringLab01ApplicationTests
+2026-12-03T13:32:02.045Z DEBUG 8037 --- [spring-lab-01] [        async-1] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T13:32:02.047Z  INFO 8037 --- [spring-lab-01] [        async-1] kz.iitu.springlab.audit.AuditLogWriter   : audit row 1 written on async-1
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.909 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
 [INFO] 
 [INFO] Results:
 [INFO] 
-[ERROR] Errors: 
-[ERROR]   ReviewServiceBlankCommentTest.aMissingOrBlankCommentIsStoredAsNoComment:41 » NullPointer Cannot invoke "java.lang.Long.longValue()" because the return value of "kz.iitu.springlab.book.Book.getId()" is null
+[INFO] Tests run: 35, Failures: 0, Errors: 0, Skipped: 0
 [INFO] 
-[ERROR] Tests run: 35, Failures: 0, Errors: 1, Skipped: 0
 [INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ spring-lab-01 ---
+[INFO] 
+[INFO] --- spring-boot:4.1.1:repackage (repackage) @ spring-lab-01 ---
+[INFO] Replacing main artifact /home/runner/work/spring-lab-01/spring-lab-01/app/target/spring-lab-01-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/runner/work/spring-lab-01/spring-lab-01/app/target/spring-lab-01-0.0.1-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- jacoco:0.8.16:report (report) @ spring-lab-01 ---
+[INFO] Loading execution data file /home/runner/work/spring-lab-01/spring-lab-01/app/target/jacoco.exec
+[INFO] Analyzed bundle 'spring-lab-01' with 49 classes
 [INFO] ------------------------------------------------------------------------
-[INFO] BUILD FAILURE
+[INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  29.752 s
-[INFO] Finished at: 2026-12-03T13:14:01Z
+[INFO] Total time:  29.254 s
+[INFO] Finished at: 2026-12-03T13:32:03Z
 [INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.6:test (default-test) on project spring-lab-01: 
-[ERROR] 
-[ERROR] See /home/runner/work/spring-lab-01/spring-lab-01/app/target/surefire-reports for the individual test results.
-[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
-[ERROR] -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

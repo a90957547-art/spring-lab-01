@@ -10,7 +10,7 @@ Migrating schema "public" to version "6 - password encoding ids"
 Migrating schema "public" to version "7 - create accounts"
 Migrating schema "public" to version "8 - add account status"
 Migrating schema "public" to version "9 - create audit log"
-Successfully applied 9 migrations to schema "public", now at version v9 (execution time 00:00.078s)
+Successfully applied 9 migrations to schema "public", now at version v9 (execution time 00:00.056s)
  installed_rank | version |      description       | type |             script             | success 
 ----------------+---------+------------------------+------+--------------------------------+---------
               1 | 1       | create author and book | SQL  | V1__create_author_and_book.sql | t

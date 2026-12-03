@@ -20,41 +20,15 @@
 [INFO] 
 [INFO] --- surefire:3.5.6:test (default-test) @ spring-lab-01 ---
 [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.pom (5.2 kB at 19 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.6/surefire-providers-3.5.6.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.6/surefire-providers-3.5.6.pom (2.5 kB at 106 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.pom (3.1 kB at 118 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.pom (3.2 kB at 134 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.pom (2.8 kB at 142 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.pom (3.0 kB at 108 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.jar
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.6/surefire-junit-platform-3.5.6.jar (35 kB at 1.3 MB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.jar
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.jar
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.6/common-java5-3.5.6.jar (18 kB at 587 kB/s)
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar (256 kB at 3.9 MB/s)
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.jar (208 kB at 3.1 MB/s)
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar (152 kB at 2.2 MB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.pom
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.pom (3.2 kB at 153 kB/s)
-[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.jar
-[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.jar (246 kB at 9.5 MB/s)
 [INFO] 
 [INFO] -------------------------------------------------------
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running kz.iitu.springlab.account.TransferServiceTest
-13:00:19.148 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-13:00:19.265 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
-13:00:19.340 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-13:00:19.342 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
+13:18:10.627 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:18:10.725 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
+13:18:10.793 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [kz.iitu.springlab.account.TransferServiceTest]: TransferServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:18:10.795 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.TransferServiceTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -65,33 +39,33 @@
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:00:19.574Z  INFO 4779 --- [spring-lab-01] [           main] k.i.s.account.TransferServiceTest        : Starting TransferServiceTest using Java 21.0.13.1 with PID 4779 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:00:19.575Z  INFO 4779 --- [spring-lab-01] [           main] k.i.s.account.TransferServiceTest        : No active profile set, falling back to 1 default profile: "default"
-2026-12-03T13:00:20.139Z  INFO 4779 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-03T13:00:20.181Z  INFO 4779 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 6 JPA repository interfaces.
-2026-12-03T13:00:20.735Z  INFO 4779 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-03T13:00:20.902Z  INFO 4779 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4cfc0c48
-2026-12-03T13:00:20.903Z  INFO 4779 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-03T13:00:20.923Z  INFO 4779 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/springlab (PostgreSQL 17.12)
-2026-12-03T13:00:20.979Z  INFO 4779 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
-2026-12-03T13:00:20.983Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 10 migrations (execution time 00:00.019s)
-2026-12-03T13:00:20.999Z  INFO 4779 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
-2026-12-03T13:00:21.057Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
-2026-12-03T13:00:21.065Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
-2026-12-03T13:00:21.098Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
-2026-12-03T13:00:21.115Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
-2026-12-03T13:00:21.135Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
-2026-12-03T13:00:21.147Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
-2026-12-03T13:00:21.212Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
-2026-12-03T13:00:21.224Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
-2026-12-03T13:00:21.234Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
-2026-12-03T13:00:21.261Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
-2026-12-03T13:00:21.271Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
-2026-12-03T13:00:21.282Z  INFO 4779 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 10 migrations to schema "public", now at version v10 (execution time 00:00.073s)
-2026-12-03T13:00:21.371Z  INFO 4779 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-03T13:00:21.414Z  INFO 4779 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
-2026-12-03T13:00:21.729Z  INFO 4779 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-03T13:00:21.797Z  INFO 4779 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-03T13:18:11.015Z  INFO 4152 --- [spring-lab-01] [           main] k.i.s.account.TransferServiceTest        : Starting TransferServiceTest using Java 21.0.13.1 with PID 4152 (started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:18:11.017Z  INFO 4152 --- [spring-lab-01] [           main] k.i.s.account.TransferServiceTest        : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:18:11.545Z  INFO 4152 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T13:18:11.583Z  INFO 4152 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 32 ms. Found 6 JPA repository interfaces.
+2026-12-03T13:18:12.060Z  INFO 4152 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T13:18:12.206Z  INFO 4152 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5ba184fc
+2026-12-03T13:18:12.208Z  INFO 4152 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T13:18:12.228Z  INFO 4152 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/springlab (PostgreSQL 17.12)
+2026-12-03T13:18:12.283Z  INFO 4152 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-03T13:18:12.286Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 10 migrations (execution time 00:00.018s)
+2026-12-03T13:18:12.300Z  INFO 4152 --- [spring-lab-01] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-03T13:18:12.356Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-03T13:18:12.366Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create author and book"
+2026-12-03T13:18:12.396Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed catalogue"
+2026-12-03T13:18:12.415Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create review"
+2026-12-03T13:18:12.437Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - seed reviews"
+2026-12-03T13:18:12.452Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - security"
+2026-12-03T13:18:12.469Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - password encoding ids"
+2026-12-03T13:18:12.479Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - create accounts"
+2026-12-03T13:18:12.492Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - add account status"
+2026-12-03T13:18:12.501Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "9 - create audit log"
+2026-12-03T13:18:12.512Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "10 - index accounts owner name"
+2026-12-03T13:18:12.527Z  INFO 4152 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 10 migrations to schema "public", now at version v10 (execution time 00:00.072s)
+2026-12-03T13:18:12.618Z  INFO 4152 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T13:18:12.655Z  INFO 4152 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-03T13:18:12.946Z  INFO 4152 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T13:18:12.998Z  INFO 4152 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:5432/springlab]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
@@ -103,48 +77,48 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-03T13:00:22.545Z  INFO 4779 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-03T13:00:22.577Z  INFO 4779 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-03T13:00:22.652Z  INFO 4779 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-03T13:00:23.030Z  INFO 4779 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
-2026-12-03T13:00:23.200Z  INFO 4779 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
-2026-12-03T13:00:23.457Z  INFO 4779 --- [spring-lab-01] [           main] k.i.s.account.TransferServiceTest        : Started TransferServiceTest in 4.069 seconds (process running for 5.146)
+2026-12-03T13:18:13.582Z  INFO 4152 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T13:18:13.612Z  INFO 4152 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T13:18:13.689Z  INFO 4152 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T13:18:14.124Z  INFO 4152 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-12-03T13:18:14.309Z  INFO 4152 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-03T13:18:14.598Z  INFO 4152 --- [spring-lab-01] [           main] k.i.s.account.TransferServiceTest        : Started TransferServiceTest in 3.765 seconds (process running for 4.747)
 Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
 OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
 WARNING: A Java agent has been loaded dynamically (/home/runner/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.11/byte-buddy-agent-1.18.11.jar)
 WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
 WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
 WARNING: Dynamic loading of agents will be disallowed by default in a future release
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.072 s -- in kz.iitu.springlab.account.TransferServiceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.684 s -- in kz.iitu.springlab.account.TransferServiceTest
 [INFO] Running kz.iitu.springlab.account.PropagationTest
-2026-12-03T13:00:24.088Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.091Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
-2026-12-03T13:00:24.092Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.093Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.089 s -- in kz.iitu.springlab.account.PropagationTest
+2026-12-03T13:18:15.194Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.195Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
+2026-12-03T13:18:15.196Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.PropagationTest]: PropagationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.196Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.PropagationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in kz.iitu.springlab.account.PropagationTest
 [INFO] Running kz.iitu.springlab.account.OptimisticLockingTest
-2026-12-03T13:00:24.178Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.179Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
-2026-12-03T13:00:24.179Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.180Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
+2026-12-03T13:18:15.266Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.268Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
+2026-12-03T13:18:15.272Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.OptimisticLockingTest]: OptimisticLockingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.273Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.OptimisticLockingTest
 first commit: balance 900.00, version 2 -> 3
 second commit rejected: ObjectOptimisticLockingFailureException - Row was already updated or deleted by another transaction for entity [kz.iitu.springlab.account.Account with id '1']
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in kz.iitu.springlab.account.OptimisticLockingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in kz.iitu.springlab.account.OptimisticLockingTest
 [INFO] Running kz.iitu.springlab.account.IsolationTest
-2026-12-03T13:00:24.223Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.224Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
-2026-12-03T13:00:24.224Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.225Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
+2026-12-03T13:18:15.316Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.318Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
+2026-12-03T13:18:15.320Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.IsolationTest]: IsolationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.321Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.IsolationTest
 database: PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
 READ_COMMITTED: first read 1000.00, second read 777.00
 database: PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
 REPEATABLE_READ: first read 1000.00, second read 1000.00
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in kz.iitu.springlab.account.IsolationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in kz.iitu.springlab.account.IsolationTest
 [INFO] Running kz.iitu.springlab.account.SchemaVersioningTest
-2026-12-03T13:00:24.260Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.264Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
-2026-12-03T13:00:24.265Z  INFO 4779 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T13:00:24.265Z  INFO 4779 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
+2026-12-03T13:18:15.372Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.373Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
+2026-12-03T13:18:15.374Z  INFO 4152 --- [spring-lab-01] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [kz.iitu.springlab.account.SchemaVersioningTest]: SchemaVersioningTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T13:18:15.375Z  INFO 4152 --- [spring-lab-01] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration kz.iitu.springlab.SpringLab01Application for test class kz.iitu.springlab.account.SchemaVersioningTest
 1 create author and book true
 2 seed catalogue true
 3 create review true
@@ -155,7 +129,7 @@ REPEATABLE_READ: first read 1000.00, second read 1000.00
 8 add account status true
 9 create audit log true
 10 index accounts owner name true
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in kz.iitu.springlab.account.SchemaVersioningTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in kz.iitu.springlab.account.SchemaVersioningTest
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -164,6 +138,6 @@ REPEATABLE_READ: first read 1000.00, second read 1000.00
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  7.876 s
-[INFO] Finished at: 2026-12-03T13:00:24Z
+[INFO] Total time:  6.620 s
+[INFO] Finished at: 2026-12-03T13:18:15Z
 [INFO] ------------------------------------------------------------------------

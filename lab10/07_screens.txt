@@ -2,4 +2,4 @@ anonymous /books -> http://localhost:8080/login
 user /books -> http://localhost:8080/books
 user /admin -> 403 http://localhost:8080/admin
 admin /admin -> 200
-csrf field: <input type="hidden" name="_csrf" value="qgJyErXPdGwxRHz_Ga3Po-ZJBsoO4dWLKmbwqe_X92dBH-VnnzpKdtf5RwocfEyefYD7l4B4K6g91uSmHQPJy4riw1QgftdX">
+csrf field: <input type="hidden" name="_csrf" value="obCnpMPQQaMwTtzcjGXjAvz59ZvO1NIh-qhUq9NJOQwcoyG1k9bCwfPmc5YdK-S6uUjXZ8zB2Pmt5rcMz8tjnrd4WDh_lxCF">

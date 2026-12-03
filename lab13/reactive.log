@@ -8,10 +8,10 @@
 
  :: Spring Boot ::                (v4.1.1)
 
-2026-12-03T13:04:12.681Z  INFO 5532 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : Starting ReactiveDemoApplication v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 5532 (/home/runner/work/spring-lab-01/spring-lab-01/app/reactive-demo/target/reactive-demo-0.0.1-SNAPSHOT.jar started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
-2026-12-03T13:04:12.685Z  INFO 5532 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : No active profile set, falling back to 1 default profile: "default"
-2026-12-03T13:04:13.735Z  INFO 5532 --- [reactive-demo] [           main] o.s.boot.reactor.netty.NettyWebServer    : Netty started on port 8081 (http)
-2026-12-03T13:04:13.741Z  INFO 5532 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : Started ReactiveDemoApplication in 1.475 seconds (process running for 1.916)
-2026-12-03T13:04:13.743Z  INFO 5532 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : CPU cores: 4, event-loop threads: 4, boundedElastic threads at most: 40
-2026-12-03T13:13:31.280Z  INFO 5532 --- [reactive-demo] [ionShutdownHook] o.s.boot.reactor.netty.GracefulShutdown  : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-03T13:13:31.281Z  INFO 5532 --- [reactive-demo] [ netty-shutdown] o.s.boot.reactor.netty.GracefulShutdown  : Graceful shutdown complete
+2026-12-03T13:22:15.731Z  INFO 5454 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : Starting ReactiveDemoApplication v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 5454 (/home/runner/work/spring-lab-01/spring-lab-01/app/reactive-demo/target/reactive-demo-0.0.1-SNAPSHOT.jar started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T13:22:15.736Z  INFO 5454 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T13:22:16.865Z  INFO 5454 --- [reactive-demo] [           main] o.s.boot.reactor.netty.NettyWebServer    : Netty started on port 8081 (http)
+2026-12-03T13:22:16.874Z  INFO 5454 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : Started ReactiveDemoApplication in 1.559 seconds (process running for 2.027)
+2026-12-03T13:22:16.877Z  INFO 5454 --- [reactive-demo] [           main] k.i.r.ReactiveDemoApplication            : CPU cores: 4, event-loop threads: 4, boundedElastic threads at most: 40
+2026-12-03T13:31:33.762Z  INFO 5454 --- [reactive-demo] [ionShutdownHook] o.s.boot.reactor.netty.GracefulShutdown  : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-03T13:31:33.764Z  INFO 5454 --- [reactive-demo] [ netty-shutdown] o.s.boot.reactor.netty.GracefulShutdown  : Graceful shutdown complete

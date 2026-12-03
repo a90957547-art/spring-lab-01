@@ -1,12 +1,12 @@
 
 ### 4.1 the hidden field in the source of /books/new (as admin)
-18:        <form class="inline" action="/logout" method="post"><input type="hidden" name="_csrf" value="981-yz89acLsocZJUgB6RxBkZwOeWv86jrIBwRRHnUys2JdawfVN-gxYUfHBmPF-Zy1OJHIASjqpP5oXvoM59CN-pHWeufVp"/>
-25:<form action="/books" method="post"><input type="hidden" name="_csrf" value="981-yz89acLsocZJUgB6RxBkZwOeWv86jrIBwRRHnUys2JdawfVN-gxYUfHBmPF-Zy1OJHIASjqpP5oXvoM59CN-pHWeufVp"/>
+18:        <form class="inline" action="/logout" method="post"><input type="hidden" name="_csrf" value="lZ2leHQFKMYflXc2FIFTJ6hUmDXr9FGcJTkp0ShcKWVG-9mDoaTES0RkGvEyoE9XJaxnEMxitVTbzWmxFV8f4hlpTwFyzbuz"/>
+25:<form action="/books" method="post"><input type="hidden" name="_csrf" value="lZ2leHQFKMYflXc2FIFTJ6hUmDXr9FGcJTkp0ShcKWVG-9mDoaTES0RkGvEyoE9XJaxnEMxitVTbzWmxFV8f4hlpTwFyzbuz"/>
 
 ### 4.2 call 1 - log in as admin WITHOUT a token, as in the listing
 $ curl -i -c cookies.txt -X POST localhost:8080/login -d "username=admin&password=admin123"
 HTTP/1.1 403 
-Set-Cookie: JSESSIONID=A7B39182D11FCFC2F13A1F2CB7252387; Path=/; HttpOnly
+Set-Cookie: JSESSIONID=07C76F7675459F2C6186A0E568D37FE6; Path=/; HttpOnly
 X-Content-Type-Options: nosniff
 X-XSS-Protection: 0
 Cache-Control: no-cache, no-store, max-age=0, must-revalidate
@@ -23,7 +23,7 @@ Pragma: no-cache
 Expires: 0
 
 ### 4.2 call 3 - the same request WITH the token taken from the page
-token from the page: A7G2OUaG... (96 characters)
+token from the page: 6Dy7DM2P... (96 characters)
 $ curl -i -b cookies.txt -X POST localhost:8080/books -d "title=Genuine&genre=NOVEL&year=2020&_csrf=<token>"
 HTTP/1.1 302 
 X-Content-Type-Options: nosniff
