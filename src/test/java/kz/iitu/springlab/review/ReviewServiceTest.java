@@ -73,7 +73,11 @@ class ReviewServiceTest {
     void aNewReviewIsSavedForTheRightBookReaderAndTime() {
         given(books.findById(1L)).willReturn(Optional.of(dune));
         given(reviews.existsByBookIdAndReader(1L, "user")).willReturn(false);
-        given(reviews.save(any(Review.class))).willAnswer(call -> call.getArgument(0));
+        given(reviews.save(any(Review.class))).willAnswer(call -> {
+            Review r = call.getArgument(0);
+            org.springframework.test.util.ReflectionTestUtils.setField(r, "id", 100L);   // what the database would assign
+            return r;
+        });
 
         service.add(1L, "user", new ReviewRequest(5, "  A classic.  "));
 

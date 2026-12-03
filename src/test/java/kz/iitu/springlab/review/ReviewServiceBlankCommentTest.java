@@ -32,7 +32,11 @@ class ReviewServiceBlankCommentTest {
     void aMissingOrBlankCommentIsStoredAsNoComment() {
         var service = new ReviewService(reviews, books, Clock.systemUTC());
         given(books.findById(1L)).willReturn(Optional.of(new Book("Dune", Genre.SCIENCE_FICTION, 1965, null)));
-        given(reviews.save(any(Review.class))).willAnswer(call -> call.getArgument(0));
+        given(reviews.save(any(Review.class))).willAnswer(call -> {
+            Review r = call.getArgument(0);
+            org.springframework.test.util.ReflectionTestUtils.setField(r, "id", 100L);   // what the database would assign
+            return r;
+        });
 
         service.add(1L, "user", new ReviewRequest(4, null));
         service.add(1L, "admin", new ReviewRequest(4, "   "));
