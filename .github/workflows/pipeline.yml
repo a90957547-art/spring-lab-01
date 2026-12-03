@@ -1,0 +1,99 @@
+name: pipeline
+
+on:
+  push:
+    branches: [ci-import]
+    paths: ['import/go']
+  workflow_dispatch:
+    inputs:
+      labs:
+        description: 'labs to run, e.g. "10 11 12 13"'
+        default: '10 11 12 13'
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Import the branches from the bundle
+        run: |
+          git fetch -q origin '+refs/heads/*:refs/remotes/origin/*'   # prerequisites of an incremental bundle
+          cat import/part-* | base64 -d > /tmp/repo.bundle
+          git bundle verify /tmp/repo.bundle
+          git fetch /tmp/repo.bundle 'refs/heads/*:refs/remotes/bundle/*'
+          for b in $(git for-each-ref --format='%(refname:strip=3)' refs/remotes/bundle/); do
+            git push --force origin "refs/remotes/bundle/$b:refs/heads/$b"
+          done
+
+  lab:
+    needs: import
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        lab: ['10', '11', '12', '13']
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env: { POSTGRES_DB: springlab, POSTGRES_USER: springlab, POSTGRES_PASSWORD: springlab }
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports: ['6379:6379']
+    steps:
+      - name: Skip?
+        id: skip
+        run: |
+          want="${{ github.event.inputs.labs || '10 11 12 13' }}"
+          case " $want " in *" ${{ matrix.lab }} "*) echo "run=yes" >> $GITHUB_OUTPUT;; *) echo "run=no" >> $GITHUB_OUTPUT;; esac
+      - uses: actions/checkout@v4
+        if: steps.skip.outputs.run == 'yes'
+        with: { ref: 'lab${{ matrix.lab }}', path: app }
+      - uses: actions/checkout@v4
+        if: steps.skip.outputs.run == 'yes'
+        with: { ref: ci, path: ci }
+      - uses: actions/checkout@v4
+        if: steps.skip.outputs.run == 'yes' && matrix.lab == '10'
+        with: { ref: lab09, path: lab09 }
+      - uses: actions/setup-java@v4
+        if: steps.skip.outputs.run == 'yes'
+        with: { distribution: temurin, java-version: '21', cache: maven }
+      - name: Tools
+        if: steps.skip.outputs.run == 'yes'
+        run: |
+          pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
+          curl -sSL -o app/oha https://github.com/hatoo/oha/releases/latest/download/oha-linux-amd64 && chmod +x app/oha
+      - name: Run lab ${{ matrix.lab }}
+        if: steps.skip.outputs.run == 'yes'
+        working-directory: app
+        env: { OUT: '${{ github.workspace }}/out' }
+        run: bash ../ci/lab${{ matrix.lab }}.sh
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.skip.outputs.run == 'yes'
+        with:
+          name: lab${{ matrix.lab }}
+          path: out/
+
+  publish:
+    needs: lab
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: artifacts }
+      - name: Commit the evidence to branch ci-evidence
+        run: |
+          git init -q ev && cd ev
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch -q origin ci-evidence && git checkout -q ci-evidence || git checkout -q --orphan ci-evidence
+          for d in ../artifacts/*/; do n=$(basename $d); for sub in $d*/; do s=$(basename $sub); rm -rf "$s"; cp -r "$sub" "$s"; done; done
+          find . -name "*.log" -size +3M -delete
+          git -c user.name=ci -c user.email=ci@localhost add -A
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "evidence of run ${{ github.run_number }}" || true
+          git push -q origin HEAD:ci-evidence
