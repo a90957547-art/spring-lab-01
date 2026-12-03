@@ -1,0 +1,128 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-03T12:37:26.570Z  INFO 4197 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Starting SpringLab01Application v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 4197 (/home/runner/work/spring-lab-01/spring-lab-01/app/target/spring-lab-01-0.0.1-SNAPSHOT.jar started by runner in /home/runner/work/spring-lab-01/spring-lab-01/app)
+2026-12-03T12:37:26.575Z  INFO 4197 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T12:37:28.166Z  INFO 4197 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-03T12:37:28.168Z  INFO 4197 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-03T12:37:28.337Z  INFO 4197 --- [spring-lab-01] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 158 ms. Found 6 JPA repository interfaces.
+2026-12-03T12:37:29.376Z  INFO 4197 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-03T12:37:29.394Z  INFO 4197 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T12:37:29.394Z  INFO 4197 --- [spring-lab-01] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-03T12:37:29.421Z  INFO 4197 --- [spring-lab-01] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2768 ms
+2026-12-03T12:37:30.264Z  INFO 4197 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T12:37:30.473Z  INFO 4197 --- [spring-lab-01] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@523ade68
+2026-12-03T12:37:30.474Z  INFO 4197 --- [spring-lab-01] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T12:37:30.495Z  INFO 4197 --- [spring-lab-01] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/springlab (PostgreSQL 17.12)
+2026-12-03T12:37:30.584Z  INFO 4197 --- [spring-lab-01] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 11 migrations (execution time 00:00.040s)
+2026-12-03T12:37:30.625Z  INFO 4197 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 11
+2026-12-03T12:37:30.628Z  INFO 4197 --- [spring-lab-01] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-03T12:37:30.749Z  INFO 4197 --- [spring-lab-01] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-03T12:37:30.824Z  INFO 4197 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-12-03T12:37:31.430Z  INFO 4197 --- [spring-lab-01] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-03T12:37:31.515Z  INFO 4197 --- [spring-lab-01] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/springlab]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: springlab/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-03T12:37:32.464Z  INFO 4197 --- [spring-lab-01] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-03T12:37:32.517Z  INFO 4197 --- [spring-lab-01] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T12:37:32.626Z  INFO 4197 --- [spring-lab-01] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-03T12:37:33.405Z  INFO 4197 --- [spring-lab-01] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-12-03T12:37:33.763Z  INFO 4197 --- [spring-lab-01] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-12-03T12:37:34.434Z  INFO 4197 --- [spring-lab-01] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-03T12:37:34.539Z  INFO 4197 --- [spring-lab-01] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T12:37:34.555Z  INFO 4197 --- [spring-lab-01] [           main] k.iitu.springlab.SpringLab01Application  : Started SpringLab01Application in 8.562 seconds (process running for 9.273)
+2026-12-03T12:37:34.594Z  INFO 4197 --- [spring-lab-01] [        sched-1] k.i.s.popular.PopularBooksRefreshJob     : popular books refreshed: 4 rows in 16 ms (thread sched-1)
+2026-12-03T12:37:35.510Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T12:37:35.510Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T12:37:35.512Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-03T12:37:36.638Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:36.666Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:36.807Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:36.809Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:36.810Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-2] k.i.s.s.DatabaseUserDetailsService       : password of 'admin' re-encoded: {bcrypt} -> {argon2}
+2026-12-03T12:37:36.828Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : update app_user set enabled=?,password_hash=?,username=? where id=?
+2026-12-03T12:37:36.861Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0
+2026-12-03T12:37:37.321Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:37.322Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:37.431Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:37.433Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:37.434Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-4] k.i.s.s.DatabaseUserDetailsService       : password of 'user' re-encoded: {bcrypt} -> {argon2}
+2026-12-03T12:37:37.434Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : update app_user set enabled=?,password_hash=?,username=? where id=?
+2026-12-03T12:37:37.467Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T12:37:37.505Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-6] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:37.506Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-6] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:37.685Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-7] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:37.686Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-7] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:37.746Z DEBUG 4197 --- [spring-lab-01] [io-8080-exec-10] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:37.747Z DEBUG 4197 --- [spring-lab-01] [io-8080-exec-10] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:37.862Z DEBUG 4197 --- [spring-lab-01] [io-8080-exec-10] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T12:37:37.864Z DEBUG 4197 --- [spring-lab-01] [io-8080-exec-10] org.hibernate.SQL                        : update author set country=?,name=? where id=?
+2026-12-03T12:37:37.948Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:37.949Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:37.997Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-2] org.hibernate.SQL                        : select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+2026-12-03T12:37:38.018Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:38.019Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:38.089Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-4] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T12:37:38.098Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-4] k.i.springlab.book.BookRestController    : book 7 created on http-nio-8080-exec-4
+2026-12-03T12:37:38.102Z  INFO 4197 --- [spring-lab-01] [        async-1] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 7 on async-1
+2026-12-03T12:37:38.121Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-5] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:38.123Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-5] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:38.160Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-5] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T12:37:38.163Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-5] k.i.springlab.book.BookRestController    : book 8 created on http-nio-8080-exec-5
+2026-12-03T12:37:38.163Z  INFO 4197 --- [spring-lab-01] [        async-2] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 8 on async-2
+2026-12-03T12:37:38.174Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-6] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:38.176Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-6] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:38.213Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-6] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T12:37:38.215Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-6] k.i.springlab.book.BookRestController    : book 9 created on http-nio-8080-exec-6
+2026-12-03T12:37:38.216Z  INFO 4197 --- [spring-lab-01] [        async-3] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 9 on async-3
+2026-12-03T12:37:40.107Z DEBUG 4197 --- [spring-lab-01] [        async-1] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T12:37:40.111Z  INFO 4197 --- [spring-lab-01] [        async-1] kz.iitu.springlab.audit.AuditLogWriter   : audit row 1 written on async-1
+2026-12-03T12:37:40.164Z DEBUG 4197 --- [spring-lab-01] [        async-2] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T12:37:40.167Z  INFO 4197 --- [spring-lab-01] [        async-2] kz.iitu.springlab.audit.AuditLogWriter   : audit row 2 written on async-2
+2026-12-03T12:37:40.217Z DEBUG 4197 --- [spring-lab-01] [        async-3] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T12:37:40.219Z  INFO 4197 --- [spring-lab-01] [        async-3] kz.iitu.springlab.audit.AuditLogWriter   : audit row 3 written on async-3
+2026-12-03T12:37:41.232Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-8] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:41.233Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-8] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:41.279Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-8] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T12:37:41.281Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-8] k.i.springlab.book.BookRestController    : book 10 created on http-nio-8080-exec-8
+2026-12-03T12:37:41.281Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-8] kz.iitu.springlab.audit.AuditLogWriter   : self-invocation caller on http-nio-8080-exec-8
+2026-12-03T12:37:41.281Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-8] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 10 on http-nio-8080-exec-8
+2026-12-03T12:37:43.283Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-8] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T12:37:43.285Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-8] kz.iitu.springlab.audit.AuditLogWriter   : audit row 4 written on http-nio-8080-exec-8
+2026-12-03T12:37:43.297Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-7] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:43.298Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-7] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:43.334Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-7] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T12:37:43.337Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-7] k.i.springlab.book.BookRestController    : book 11 created on http-nio-8080-exec-7
+2026-12-03T12:37:43.337Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-7] kz.iitu.springlab.audit.AuditLogWriter   : self-invocation caller on http-nio-8080-exec-7
+2026-12-03T12:37:43.337Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-7] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 11 on http-nio-8080-exec-7
+2026-12-03T12:37:45.339Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-7] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T12:37:45.342Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-7] kz.iitu.springlab.audit.AuditLogWriter   : audit row 5 written on http-nio-8080-exec-7
+2026-12-03T12:37:45.354Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-9] org.hibernate.SQL                        : select au1_0.id,au1_0.enabled,au1_0.password_hash,au1_0.username from app_user au1_0 where au1_0.username=?
+2026-12-03T12:37:45.355Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-9] org.hibernate.SQL                        : select r1_0.user_id,r1_0.role from user_role r1_0 where r1_0.user_id=?
+2026-12-03T12:37:45.397Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-9] org.hibernate.SQL                        : insert into book (author_id,available,genre,title,year) values (?,?,?,?,?)
+2026-12-03T12:37:45.399Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-9] k.i.springlab.book.BookRestController    : book 12 created on http-nio-8080-exec-9
+2026-12-03T12:37:45.399Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-9] kz.iitu.springlab.audit.AuditLogWriter   : self-invocation caller on http-nio-8080-exec-9
+2026-12-03T12:37:45.399Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-9] kz.iitu.springlab.audit.AuditLogWriter   : writing audit 'BOOK_CREATED' for book 12 on http-nio-8080-exec-9
+2026-12-03T12:37:47.400Z DEBUG 4197 --- [spring-lab-01] [nio-8080-exec-9] org.hibernate.SQL                        : insert into audit_log (action,created_at,details) values (?,?,?)
+2026-12-03T12:37:47.402Z  INFO 4197 --- [spring-lab-01] [nio-8080-exec-9] kz.iitu.springlab.audit.AuditLogWriter   : audit row 6 written on http-nio-8080-exec-9
+2026-12-03T12:37:50.456Z  INFO 4197 --- [spring-lab-01] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-03T12:37:50.457Z  INFO 4197 --- [spring-lab-01] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-03T12:37:50.477Z  INFO 4197 --- [spring-lab-01] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-03T12:37:50.480Z  INFO 4197 --- [spring-lab-01] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-03T12:37:50.483Z  INFO 4197 --- [spring-lab-01] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

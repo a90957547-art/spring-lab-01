@@ -1,0 +1,12 @@
+
+### select username, password_hash from app_user;  (after user and admin logged in through the browser)
+ id | username |                                               password_hash                                               | len 
+----+----------+-----------------------------------------------------------------------------------------------------------+-----
+  1 | user     | {argon2}$argon2id$v=19$m=16384,t=2,p=1$DNF0ClLVLpfmbtIizb8ONg$r6KXT/Tnq+bVWDTXDHs0zpOfFIG28aOyDS1fFXHk1NI | 105
+  2 | admin    | {argon2}$argon2id$v=19$m=16384,t=2,p=1$8rOD9KtN3t5qkwyj9U4eag$CqZXI66+EcgBaVh6viMTWUY0cX7VwRA2msL9x1DAB+4 | 105
+(2 rows)
+
+
+### application log: the upgrade
+{bcrypt} -> {argon2}
+{bcrypt} -> {argon2}

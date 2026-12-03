@@ -1,0 +1,8 @@
+
+### Access matrix (status code and redirect target)
+Request                  | Anonymous              | user                   | admin                 
+GET /                    | 200                    | 200                    | 200                   
+GET /books               | 401                    | 401                    | 401                   
+POST /books              | 403                    | 403                    | 403                   
+GET /admin               | 401                    | 401                    | 401                   
+GET /nowhere             | 401                    | 401                    | 401                   

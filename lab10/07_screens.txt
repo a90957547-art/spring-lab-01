@@ -1,0 +1,5 @@
+anonymous /books -> http://localhost:8080/login
+user /books -> http://localhost:8080/books
+user /admin -> 403 http://localhost:8080/admin
+admin /admin -> 200
+csrf field: <input type="hidden" name="_csrf" value="CwFKv9pTdkonzE6hUMmNFg1qOqe9ryLCqQnDXLJFVXOToIm5OGR5iLhgQXwK-y3HMeS5dGlcF5-EnEPvy2ugbodwbUKhkuvY">

@@ -1,0 +1,30 @@
+
+### Task 1 - AuthorService.byId cached in Redis (variant 4)
+$ curl -u user:user123 localhost:8080/api/authors/1
+{"id":1,"name":"Frank Herbert","country":"USA"}
+-> select ... from author logged: 1
+$ curl -u user:user123 localhost:8080/api/authors/1
+{"id":1,"name":"Frank Herbert","country":"USA"}
+-> select ... from author logged: 0
+
+$ redis-cli KEYS "authors*"
+authors::1
+$ redis-cli TTL authors::1
+600
+
+$ curl -u admin:admin123 localhost:8080/actuator/caches
+{"cacheManagers":{"cacheManager":{"caches":{"authors":{"target":"org.springframework.data.redis.cache.DefaultRedisCacheWriter"}}}}}
+
+$ curl -u admin:admin123 -X PUT localhost:8080/api/authors/1 -d {"name":"Frank Patrick Herbert","country":"USA"}
+{"id":1,"name":"Frank Patrick Herbert","country":"USA"}
+$ redis-cli KEYS "authors*"
+
+(empty: evicted)
+{"id":1,"name":"Frank Patrick Herbert","country":"USA"}
+-> select ... from author logged: 1
+
+### the SELECTs in the application log
+select a1_0.id,a1_0.country,a1_0.name from author a1_0
+select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?
+select a1_0.id,a1_0.country,a1_0.name from author a1_0 where a1_0.id=?

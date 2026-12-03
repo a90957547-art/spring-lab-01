@@ -1,0 +1,4 @@
+
+### enabled = false for user, then a login attempt
+after the POST /login: 401 
+HTTP/1.1 401 

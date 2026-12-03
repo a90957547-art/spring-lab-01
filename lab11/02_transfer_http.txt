@@ -1,0 +1,11 @@
+
+### GET /api/accounts
+[{"id":1,"ownerName":"Alice","balance":1000.00,"status":"ACTIVE","version":0},{"id":2,"ownerName":"Bob","balance":500.00,"status":"ACTIVE","version":0}]
+
+### POST /api/accounts/transfers 100.00 Alice -> Bob
+HTTP/1.1 204 
+[{"id":1,"ownerName":"Alice","balance":900.00,"status":"ACTIVE","version":1},{"id":2,"ownerName":"Bob","balance":600.00,"status":"ACTIVE","version":1}]
+
+### POST /api/accounts/transfers 5000.00 Alice -> Bob (more than the balance)
+{"detail":"Insufficient funds","instance":"/api/accounts/transfers","status":422,"title":"Unprocessable Content"}
+[{"id":1,"ownerName":"Alice","balance":900.00,"status":"ACTIVE","version":1},{"id":2,"ownerName":"Bob","balance":600.00,"status":"ACTIVE","version":1}]

@@ -1,0 +1,37 @@
+
+### 4.1 the hidden field in the source of /books/new (as admin)
+
+### 4.2 call 1 - log in as admin WITHOUT a token, as in the listing
+$ curl -i -c cookies.txt -X POST localhost:8080/login -d "username=admin&password=admin123"
+HTTP/1.1 403 
+Set-Cookie: JSESSIONID=C29BF8A83D669E7FD0E3260B91ED226D; Path=/; HttpOnly
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+(the login form is CSRF-protected too, so we log in properly, with the token from the login page)
+
+### 4.2 call 2 - POST /books with the session cookie but WITHOUT the token
+$ curl -i -b cookies.txt -X POST localhost:8080/books -d "title=Forged&genre=NOVEL&year=2020"
+HTTP/1.1 403 
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+
+### 4.2 call 3 - the same request WITH the token taken from the page
+token from the page: ... (0 characters)
+$ curl -i -b cookies.txt -X POST localhost:8080/books -d "title=Genuine&genre=NOVEL&year=2020&_csrf=<token>"
+HTTP/1.1 403 
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+
+### books table afterwards
+ id | title 
+----+-------
+(0 rows)
+

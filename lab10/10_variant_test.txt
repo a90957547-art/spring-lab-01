@@ -1,0 +1,4 @@
+new hash of user123: {argon2}$argon2id$v=19$m=16384,t=2,p=1$+vc1iB/LBXLxiriAZOx6UQ$sVFuu+NnNJkSAVAQUyIcgppeMOL1u/vUTj/+w+Ivn1E (105 characters)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.707 s -- in kz.iitu.springlab.security.PasswordEncodingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

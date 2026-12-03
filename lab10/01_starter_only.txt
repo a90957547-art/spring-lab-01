@@ -1,0 +1,25 @@
+
+### Task 1.2 - spring-boot-starter-security added to lab09, no configuration
+$ curl -i localhost:8080/books
+HTTP/1.1 401 
+Set-Cookie: JSESSIONID=C982F57491E9CAE8FB8810A1A21E2A24; Path=/; HttpOnly
+WWW-Authenticate: Basic realm="Realm", charset="UTF-8"
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+
+$ curl -i localhost:8080/api/books
+HTTP/1.1 401 
+Set-Cookie: JSESSIONID=BC89061658B7B47DAFEA734E8B1669B4; Path=/; HttpOnly
+WWW-Authenticate: Basic realm="Realm", charset="UTF-8"
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+
+log:
+Using generated security password: 95974355-0149-4fcc-9161-589b27b95ef9
+This generated password is for development use only. Your security configuration must be updated before running your application in production.

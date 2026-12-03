@@ -1,0 +1,416 @@
+Netty started on port 8081 (http)
+40
+
+### WebFlux /slow
+thread field: {"ok":true,"thread":"parallel-2"}
+--- run 1
+Summary:
+  Success rate:	100.00%
+  Total:	4253.6481 ms
+  Slowest:	349.8628 ms
+  Fastest:	300.3216 ms
+  Average:	304.4069 ms
+  Requests/sec:	470.1846
+
+  Total data:	64.45 KiB
+  Size/request:	33 B
+  Size/sec:	15.15 KiB
+
+Response time histogram:
+  300.322 ms [1]    |
+  305.276 ms [1628] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  310.230 ms [197]  |■■■
+  315.184 ms [39]   |
+  320.138 ms [23]   |
+  325.092 ms [30]   |
+  330.046 ms [19]   |
+  335.000 ms [25]   |
+  339.955 ms [12]   |
+  344.909 ms [11]   |
+  349.863 ms [15]   |
+
+Response time distribution:
+  10.00% in 300.5854 ms
+  25.00% in 300.8940 ms
+  50.00% in 301.8487 ms
+  75.00% in 303.8485 ms
+  90.00% in 309.1321 ms
+  95.00% in 322.3076 ms
+  99.00% in 343.7278 ms
+  99.90% in 349.6660 ms
+  99.99% in 349.8628 ms
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	2.9984 ms, 0.9294 ms, 6.2088 ms
+  DNS-lookup:	0.0060 ms, 0.0020 ms, 0.0375 ms
+  First byte:	304.4066 ms, 300.3215 ms, 349.8624 ms
+
+Status code distribution:
+  [200] 2000 responses
+--- run 2
+Summary:
+  Success rate:	100.00%
+  Total:	4230.7746 ms
+  Slowest:	320.9695 ms
+  Fastest:	300.3308 ms
+  Average:	302.3801 ms
+  Requests/sec:	472.7267
+
+  Total data:	64.45 KiB
+  Size/request:	33 B
+  Size/sec:	15.23 KiB
+
+Response time histogram:
+  300.331 ms [1]    |
+  302.395 ms [1591] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  304.459 ms [143]  |■■
+  306.522 ms [86]   |■
+  308.586 ms [42]   |
+  310.650 ms [31]   |
+  312.714 ms [22]   |
+  314.778 ms [24]   |
+  316.842 ms [21]   |
+  318.906 ms [26]   |
+  320.970 ms [13]   |
+
+Response time distribution:
+  10.00% in 300.4916 ms
+  25.00% in 300.7028 ms
+  50.00% in 301.0786 ms
+  75.00% in 302.0006 ms
+  90.00% in 305.7673 ms
+  95.00% in 311.5702 ms
+  99.00% in 318.1980 ms
+  99.90% in 320.5809 ms
+  99.99% in 320.9695 ms
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	2.7434 ms, 1.3641 ms, 5.2357 ms
+  DNS-lookup:	0.0052 ms, 0.0021 ms, 0.0359 ms
+  First byte:	302.3799 ms, 300.3306 ms, 320.9693 ms
+
+Status code distribution:
+  [200] 2000 responses
+--- run 3
+Summary:
+  Success rate:	100.00%
+  Total:	4228.6165 ms
+  Slowest:	321.5210 ms
+  Fastest:	300.2844 ms
+  Average:	302.1327 ms
+  Requests/sec:	472.9679
+
+  Total data:	64.45 KiB
+  Size/request:	33 B
+  Size/sec:	15.24 KiB
+
+Response time histogram:
+  300.284 ms [1]    |
+  302.408 ms [1650] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  304.532 ms [124]  |■■
+  306.655 ms [57]   |■
+  308.779 ms [29]   |
+  310.903 ms [35]   |
+  313.026 ms [37]   |
+  315.150 ms [10]   |
+  317.274 ms [36]   |
+  319.397 ms [18]   |
+  321.521 ms [3]    |
+
+Response time distribution:
+  10.00% in 300.3745 ms
+  25.00% in 300.5130 ms
+  50.00% in 300.8679 ms
+  75.00% in 301.7027 ms
+  90.00% in 305.1824 ms
+  95.00% in 311.2170 ms
+  99.00% in 317.3742 ms
+  99.90% in 321.3625 ms
+  99.99% in 321.5210 ms
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	4.4014 ms, 2.1647 ms, 7.8439 ms
+  DNS-lookup:	0.0065 ms, 0.0022 ms, 0.0396 ms
+  First byte:	302.1324 ms, 300.2842 ms, 321.5208 ms
+
+Status code distribution:
+  [200] 2000 responses
+
+### WebFlux /blocking
+thread field: {"ok":true,"thread":"reactor-http-epoll-1"}
+--- run 1
+Summary:
+  Success rate:	100.00%
+  Total:	2.5095 min
+  Slowest:	2.5093 min
+  Fastest:	0.0050 min
+  Average:	0.1810 min
+  Requests/sec:	13.2831
+
+  Total data:	83.98 KiB
+  Size/request:	43 B
+  Size/sec:	571 B
+
+Response time histogram:
+  0.005 min [1]    |
+  0.255 min [1928] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.506 min [16]   |
+  0.756 min [2]    |
+  1.007 min [2]    |
+  1.257 min [2]    |
+  1.508 min [2]    |
+  1.758 min [2]    |
+  2.008 min [2]    |
+  2.259 min [2]    |
+  2.509 min [41]   |
+
+Response time distribution:
+  10.00% in 0.1102 min
+  25.00% in 0.1152 min
+  50.00% in 0.1202 min
+  75.00% in 0.1302 min
+  90.00% in 0.1302 min
+  95.00% in 0.2354 min
+  99.00% in 2.4843 min
+  99.90% in 2.5043 min
+  99.99% in 2.5093 min
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0001 min, 0.0000 min, 0.0001 min
+  DNS-lookup:	0.0000 min, 0.0000 min, 0.0000 min
+  First byte:	0.1810 min, 0.0050 min, 2.5093 min
+
+Status code distribution:
+  [200] 2000 responses
+--- run 2
+Summary:
+  Success rate:	100.00%
+  Total:	2.5039 min
+  Slowest:	2.3135 min
+  Fastest:	0.0050 min
+  Average:	0.1809 min
+  Requests/sec:	13.3125
+
+  Total data:	83.98 KiB
+  Size/request:	43 B
+  Size/sec:	572 B
+
+Response time histogram:
+  0.005 min [1]    |
+  0.236 min [1950] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.467 min [38]   |
+  0.698 min [1]    |
+  0.928 min [2]    |
+  1.159 min [1]    |
+  1.390 min [1]    |
+  1.621 min [2]    |
+  1.852 min [1]    |
+  2.083 min [1]    |
+  2.313 min [2]    |
+
+Response time distribution:
+  10.00% in 0.1653 min
+  25.00% in 0.1703 min
+  50.00% in 0.1753 min
+  75.00% in 0.1803 min
+  90.00% in 0.1853 min
+  95.00% in 0.1903 min
+  99.00% in 0.3605 min
+  99.90% in 2.2283 min
+  99.99% in 2.3135 min
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0001 min, 0.0000 min, 0.0001 min
+  DNS-lookup:	0.0000 min, 0.0000 min, 0.0000 min
+  First byte:	0.1809 min, 0.0050 min, 2.3135 min
+
+Status code distribution:
+  [200] 2000 responses
+--- run 3
+Summary:
+  Success rate:	100.00%
+  Total:	2.5089 min
+  Slowest:	2.5088 min
+  Fastest:	0.0050 min
+  Average:	0.1810 min
+  Requests/sec:	13.2858
+
+  Total data:	83.98 KiB
+  Size/request:	43 B
+  Size/sec:	571 B
+
+Response time histogram:
+  0.005 min [1]    |
+  0.255 min [1928] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  0.506 min [20]   |
+  0.756 min [2]    |
+  1.007 min [2]    |
+  1.257 min [2]    |
+  1.507 min [1]    |
+  1.758 min [2]    |
+  2.008 min [2]    |
+  2.258 min [1]    |
+  2.509 min [39]   |
+
+Response time distribution:
+  10.00% in 0.1152 min
+  25.00% in 0.1202 min
+  50.00% in 0.1302 min
+  75.00% in 0.1352 min
+  90.00% in 0.1352 min
+  95.00% in 0.2303 min
+  99.00% in 2.4838 min
+  99.90% in 2.5088 min
+  99.99% in 2.5088 min
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0001 min, 0.0000 min, 0.0001 min
+  DNS-lookup:	0.0000 min, 0.0000 min, 0.0000 min
+  First byte:	0.1810 min, 0.0050 min, 2.5088 min
+
+Status code distribution:
+  [200] 2000 responses
+
+### WebFlux /fixed
+thread field: {"ok":true,"thread":"boundedElastic-1"}
+--- run 1
+Summary:
+  Success rate:	100.00%
+  Total:	15.3232 sec
+  Slowest:	1.5056 sec
+  Fastest:	0.3054 sec
+  Average:	1.0954 sec
+  Requests/sec:	130.5209
+
+  Total data:	77.68 KiB
+  Size/request:	39 B
+  Size/sec:	5.07 KiB
+
+Response time histogram:
+  0.305 sec [1]    |
+  0.425 sec [39]   |
+  0.545 sec [0]    |
+  0.665 sec [40]   |■
+  0.785 sec [0]    |
+  0.905 sec [566]  |■■■■■■■■■■■■■■
+  1.026 sec [20]   |
+  1.146 sec [0]    |
+  1.266 sec [1253] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.386 sec [0]    |
+  1.506 sec [81]   |■■
+
+Response time distribution:
+  10.00% in 0.9005 sec
+  25.00% in 0.9010 sec
+  50.00% in 1.2004 sec
+  75.00% in 1.2009 sec
+  90.00% in 1.2017 sec
+  95.00% in 1.2054 sec
+  99.00% in 1.5017 sec
+  99.90% in 1.5046 sec
+  99.99% in 1.5056 sec
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0031 sec, 0.0016 sec, 0.0049 sec
+  DNS-lookup:	0.0000 sec, 0.0000 sec, 0.0000 sec
+  First byte:	1.0954 sec, 0.3053 sec, 1.5056 sec
+
+Status code distribution:
+  [200] 2000 responses
+--- run 2
+Summary:
+  Success rate:	100.00%
+  Total:	15.3196 sec
+  Slowest:	1.8018 sec
+  Fastest:	0.3058 sec
+  Average:	1.0954 sec
+  Requests/sec:	130.5516
+
+  Total data:	77.68 KiB
+  Size/request:	39 B
+  Size/sec:	5.07 KiB
+
+Response time histogram:
+  0.306 sec [1]    |
+  0.455 sec [39]   |■
+  0.605 sec [15]   |
+  0.755 sec [25]   |
+  0.904 sec [589]  |■■■■■■■■■■■■■■■■
+  1.054 sec [35]   |
+  1.203 sec [1168] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.353 sec [14]   |
+  1.503 sec [98]   |■■
+  1.652 sec [11]   |
+  1.802 sec [5]    |
+
+Response time distribution:
+  10.00% in 0.9006 sec
+  25.00% in 0.9013 sec
+  50.00% in 1.2002 sec
+  75.00% in 1.2010 sec
+  90.00% in 1.2017 sec
+  95.00% in 1.5000 sec
+  99.00% in 1.5018 sec
+  99.90% in 1.8015 sec
+  99.99% in 1.8018 sec
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0033 sec, 0.0015 sec, 0.0057 sec
+  DNS-lookup:	0.0000 sec, 0.0000 sec, 0.0000 sec
+  First byte:	1.0954 sec, 0.3058 sec, 1.8018 sec
+
+Status code distribution:
+  [200] 2000 responses
+--- run 3
+Summary:
+  Success rate:	100.00%
+  Total:	15.3189 sec
+  Slowest:	1.8013 sec
+  Fastest:	0.3038 sec
+  Average:	1.0953 sec
+  Requests/sec:	130.5576
+
+  Total data:	77.68 KiB
+  Size/request:	39 B
+  Size/sec:	5.07 KiB
+
+Response time histogram:
+  0.304 sec [1]    |
+  0.454 sec [39]   |■
+  0.603 sec [3]    |
+  0.753 sec [37]   |■
+  0.903 sec [547]  |■■■■■■■■■■■■■■■
+  1.053 sec [54]   |■
+  1.202 sec [1138] |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
+  1.352 sec [88]   |■■
+  1.502 sec [83]   |■■
+  1.652 sec [8]    |
+  1.801 sec [2]    |
+
+Response time distribution:
+  10.00% in 0.9006 sec
+  25.00% in 0.9013 sec
+  50.00% in 1.2004 sec
+  75.00% in 1.2010 sec
+  90.00% in 1.2020 sec
+  95.00% in 1.2047 sec
+  99.00% in 1.5014 sec
+  99.90% in 1.8012 sec
+  99.99% in 1.8013 sec
+
+
+Details (average, fastest, slowest):
+  DNS+dialup:	0.0028 sec, 0.0014 sec, 0.0048 sec
+  DNS-lookup:	0.0000 sec, 0.0000 sec, 0.0000 sec
+  First byte:	1.0953 sec, 0.3038 sec, 1.8013 sec
+
+Status code distribution:
+  [200] 2000 responses
