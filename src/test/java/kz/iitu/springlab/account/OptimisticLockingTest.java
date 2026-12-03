@@ -3,7 +3,9 @@ package kz.iitu.springlab.account;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import kz.iitu.springlab.TestcontainersConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.orm.ObjectOptimisticLockingFailureException;
 import org.springframework.transaction.PlatformTransactionManager;
@@ -18,6 +20,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 11, task D: two copies of the same row; the stale one must not overwrite the fresh one. */
 @SpringBootTest
+@Import(TestcontainersConfiguration.class)
 class OptimisticLockingTest {
 
     @Autowired AccountRepository accounts;

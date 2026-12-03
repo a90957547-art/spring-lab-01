@@ -3,7 +3,9 @@ package kz.iitu.springlab.account;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import kz.iitu.springlab.TestcontainersConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.transaction.TransactionDefinition;
 
@@ -17,6 +19,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * read (a non-repeatable read); REPEATABLE_READ keeps the snapshot taken by its first statement.
  */
 @SpringBootTest
+@Import(TestcontainersConfiguration.class)
 class IsolationTest {
 
     @Autowired IsolationProbe probe;

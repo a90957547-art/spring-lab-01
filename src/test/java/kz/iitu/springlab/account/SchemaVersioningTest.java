@@ -2,7 +2,9 @@ package kz.iitu.springlab.account;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import kz.iitu.springlab.TestcontainersConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.jdbc.core.JdbcTemplate;
 
 import java.util.List;
@@ -11,6 +13,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 /** Lab 11, task E: what Flyway recorded in flyway_schema_history. */
 @SpringBootTest
+@Import(TestcontainersConfiguration.class)
 class SchemaVersioningTest {
 
     @Autowired JdbcTemplate jdbc;

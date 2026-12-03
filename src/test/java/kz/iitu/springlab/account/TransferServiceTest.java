@@ -3,7 +3,9 @@ package kz.iitu.springlab.account;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import kz.iitu.springlab.TestcontainersConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.jdbc.core.JdbcTemplate;
 
 import java.math.BigDecimal;
@@ -14,6 +16,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 11, task A: commit and rollback of a transfer, observed in the database with plain SQL. */
 @SpringBootTest
+@Import(TestcontainersConfiguration.class)
 class TransferServiceTest {
 
     @Autowired TransferService service;

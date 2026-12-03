@@ -3,7 +3,9 @@ package kz.iitu.springlab.account;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import kz.iitu.springlab.TestcontainersConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.jdbc.core.JdbcTemplate;
 
 import static kz.iitu.springlab.account.AccountTestSupport.ALICE;
@@ -13,6 +15,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 11, task B: does the audit record survive when the outer transaction rolls back? */
 @SpringBootTest
+@Import(TestcontainersConfiguration.class)
 class PropagationTest {
 
     @Autowired PropagationDemoService demo;
