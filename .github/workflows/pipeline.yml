@@ -22,7 +22,8 @@ jobs:
       - name: Import the branches from the bundle
         run: |
           git fetch -q origin '+refs/heads/*:refs/remotes/origin/*'   # prerequisites of an incremental bundle
-          cat import/part-* | base64 -d > /tmp/repo.bundle
+          cat import/part-* | base64 -d > /tmp/b
+          if xz -t /tmp/b 2>/dev/null; then xz -dc /tmp/b > /tmp/repo.bundle; else mv /tmp/b /tmp/repo.bundle; fi
           git bundle verify /tmp/repo.bundle
           git fetch /tmp/repo.bundle 'refs/heads/*:refs/remotes/bundle/*'
           for b in $(git for-each-ref --format='%(refname:strip=3)' refs/remotes/bundle/); do
