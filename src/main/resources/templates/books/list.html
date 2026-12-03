@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Books</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<h1>Books</h1>
+<p><a th:href="@{/books/new}">Add a book</a></p>
+<table>
+    <thead><tr><th>#</th><th>Title</th><th>Author</th><th>Genre</th><th>Year</th></tr></thead>
+    <tbody>
+    <tr th:each="b : ${books}">
+        <td th:text="${b.id}">1</td>
+        <td><a th:href="@{/books/{id}(id=${b.id})}" th:text="${b.title}">Dune</a></td>
+        <td th:text="${b.author}">Frank Herbert</td>
+        <td th:text="${b.genre}">NOVEL</td>
+        <td th:text="${b.year}">1965</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

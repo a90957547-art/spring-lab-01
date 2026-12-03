@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${book.title}">Book</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<h1 th:text="${book.title}">Dune</h1>
+<p>Author: <span th:text="${book.author}">Frank Herbert</span></p>
+<p>Genre: <span th:text="${book.genre}">NOVEL</span> · Year: <span th:text="${book.year}">1965</span></p>
+<form class="inline" th:action="@{/books/{id}/delete(id=${book.id})}" method="post">
+    <button type="submit">Delete</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Library catalogue</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<h1>Library catalogue</h1>
+<p>Spring lab project — RWPSF 3305.</p>
+<p><a th:href="@{/books}">Open the catalogue</a></p>
+</body>
+</html>
