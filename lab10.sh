@@ -16,8 +16,10 @@ PY
   wait_http http://localhost:8080/
   {
     section "Task 1.2 - spring-boot-starter-security added to lab09, no configuration"
-    echo '$ curl -i localhost:8080/books'; curl -s -i localhost:8080/books | head -8
-    echo; echo '$ curl -i localhost:8080/api/books'; curl -s -i localhost:8080/api/books | head -8
+    echo '$ curl -i -H "Accept: text/html" localhost:8080/books     (as a browser asks)'; curl -s -i -H 'Accept: text/html' localhost:8080/books | head -6
+    echo; echo '$ curl -i localhost:8080/books     (curl default: Accept */*)'; curl -s -i localhost:8080/books | head -4
+    echo; echo '$ curl -i localhost:8080/api/books'; curl -s -i localhost:8080/api/books | head -4
+    echo; echo '$ curl -s localhost:8080/login | grep -o "<title>.*</title>"'; curl -s localhost:8080/login | grep -o "<title>.*</title>"
     echo; echo 'log:'; grep -E "Using generated security password|This generated password" $L/starter-only.log
   } > $L/01_starter_only.txt 2>&1
   kill $PID; sleep 2 )
@@ -44,15 +46,15 @@ mvn -B -q test-compile
 # Task 3.4: the access matrix with curl and real sessions (form login with the CSRF token)
 login() {  # user pass jar
   rm -f $3; curl -s -c $3 -b $3 localhost:8080/login > /tmp/login.html
-  tok=$(grep -o 'name="_csrf" value="[^"]*"' /tmp/login.html | sed 's/.*value="//; s/"$//')
+  tok=$(python3 -c "import re,sys;m=re.search(r'<input[^>]*name=\"_csrf\"[^>]*>',open('/tmp/login.html').read());print(re.search(r'value=\"([^\"]*)\"',m.group(0)).group(1) if m else '')")
   curl -s -o /dev/null -c $3 -b $3 -X POST localhost:8080/login --data-urlencode "username=$1" --data-urlencode "password=$2" --data-urlencode "_csrf=$tok"
 }
-csrf_of() { curl -s -b $1 localhost:8080/books/new | grep -o 'name="_csrf" value="[^"]*"' | head -1 | sed 's/.*value="//; s/"$//'; }
+csrf_of() { curl -s -b $1 localhost:8080/books/new > /tmp/form.html; python3 -c "import re;m=re.search(r'<input[^>]*name=\"_csrf\"[^>]*>',open('/tmp/form.html').read());print(re.search(r'value=\"([^\"]*)\"',m.group(0)).group(1) if m else '')"; }
 login user user123 /tmp/u.jar; login admin admin123 /tmp/a.jar; rm -f /tmp/anon.jar; touch /tmp/anon.jar
 cell() {  # jar method path
   local extra=()
   if [ "$2" = POST ]; then t=$(csrf_of $1); [ -n "$t" ] && extra=(--data-urlencode "_csrf=$t"); extra+=(--data-urlencode "title=Matrix test" --data-urlencode "genre=NOVEL" --data-urlencode "year=2020"); fi
-  curl -s -o /dev/null -b $1 -X $2 "${extra[@]}" -w '%{http_code} %{redirect_url}' localhost:8080$3 | sed 's#http://localhost:8080##'
+  curl -s -o /dev/null -H 'Accept: text/html' -b $1 -X $2 "${extra[@]}" -w '%{http_code} %{redirect_url}' localhost:8080$3 | sed 's#http://localhost:8080##'
 }
 {
   section "Access matrix (status code and redirect target)"
@@ -100,7 +102,8 @@ psql_q "update app_user set enabled = false where username = 'user'" > /dev/null
 {
   section "enabled = false for user, then a login attempt"
   login user user123 /tmp/d.jar
-  echo "after the POST /login: $(curl -s -o /dev/null -b /tmp/d.jar -w '%{http_code} %{redirect_url}' localhost:8080/books)"
+  echo "POST /login as user/user123 -> $(curl -s -o /dev/null -c /tmp/d2.jar -b /tmp/d.jar -H 'Accept: text/html' -X POST localhost:8080/login --data-urlencode username=user --data-urlencode password=user123 --data-urlencode _csrf=$tok -w '%{http_code} %{redirect_url}' | sed 's#http://localhost:8080##')"
+  echo "then GET /books -> $(curl -s -o /dev/null -b /tmp/d2.jar -H 'Accept: text/html' -w '%{http_code} %{redirect_url}' localhost:8080/books | sed 's#http://localhost:8080##')"
   curl -s -i -u user:user123 localhost:8080/api/books | head -1
   grep -iE "disabled|DisabledException" $L/app.log | tail -2 | sed 's/^.*: //'
 } > $L/09_disabled_user.txt 2>&1
