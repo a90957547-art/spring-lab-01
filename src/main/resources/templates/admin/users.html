@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Administration</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<header th:replace="~{fragments :: header}"></header>
+<h1>Users</h1>
+<table>
+    <thead><tr><th>#</th><th>Username</th><th>Roles</th><th>Enabled</th><th>Hash (encoder id and first characters)</th></tr></thead>
+    <tbody>
+    <tr th:each="u : ${users}">
+        <td th:text="${u.id}">1</td>
+        <td th:text="${u.username}">user</td>
+        <td th:text="${u.roles}">[USER]</td>
+        <td th:text="${u.enabled}">true</td>
+        <td><code th:text="${#strings.abbreviate(u.passwordHash, 40)}">{bcrypt}$2a$10$...</code></td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
