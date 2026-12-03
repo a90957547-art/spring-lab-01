@@ -1,8 +1,10 @@
 package kz.iitu.springlab.book;
 
+import kz.iitu.springlab.TestcontainersConfiguration;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.security.access.AccessDeniedException;
 import org.springframework.security.test.context.support.WithMockUser;
 
@@ -13,6 +15,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
  * case a URL rule would miss (another controller, a scheduled job, a message listener calling the service).
  */
 @SpringBootTest
+@Import(TestcontainersConfiguration.class)
 class BookServiceSecurityTest {
 
     @Autowired BookService service;
