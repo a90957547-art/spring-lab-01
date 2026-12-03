@@ -1,4 +1,5 @@
 
 ### enabled = false for user, then a login attempt
-after the POST /login: 401 
+POST /login as user/user123 -> 302 /login?error
+then GET /books -> 302 /login
 HTTP/1.1 401 

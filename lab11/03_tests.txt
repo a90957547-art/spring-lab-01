@@ -1,13 +1,13 @@
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.055 s -- in kz.iitu.springlab.account.TransferServiceTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in kz.iitu.springlab.account.PropagationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.072 s -- in kz.iitu.springlab.account.TransferServiceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.089 s -- in kz.iitu.springlab.account.PropagationTest
 first commit: balance 900.00, version 2 -> 3
 second commit rejected: ObjectOptimisticLockingFailureException - Row was already updated or deleted by another transaction for entity [kz.iitu.springlab.account.Account with id '1']
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in kz.iitu.springlab.account.OptimisticLockingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in kz.iitu.springlab.account.OptimisticLockingTest
 database: PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
 READ_COMMITTED: first read 1000.00, second read 777.00
 database: PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
 REPEATABLE_READ: first read 1000.00, second read 1000.00
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 s -- in kz.iitu.springlab.account.IsolationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in kz.iitu.springlab.account.IsolationTest
 1 create author and book true
 2 seed catalogue true
 3 create review true
@@ -18,6 +18,6 @@ REPEATABLE_READ: first read 1000.00, second read 1000.00
 8 add account status true
 9 create audit log true
 10 index accounts owner name true
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in kz.iitu.springlab.account.SchemaVersioningTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in kz.iitu.springlab.account.SchemaVersioningTest
 [INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
 [INFO] BUILD SUCCESS

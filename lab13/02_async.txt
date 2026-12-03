@@ -1,34 +1,34 @@
 
 ### Task 2 - the audit-log write on @Async (variant 4)
-POST /api/books (through the proxy): 201 0.096468 s
-POST /api/books (through the proxy): 201 0.047102 s
-POST /api/books (through the proxy): 201 0.045538 s
-POST /api/books?auditBySelfInvocation=true: 201 2.059471 s
-POST /api/books?auditBySelfInvocation=true: 201 2.049728 s
-POST /api/books?auditBySelfInvocation=true: 201 2.053926 s
+POST /api/books (through the proxy): 201 0.073539 s
+POST /api/books (through the proxy): 201 0.035857 s
+POST /api/books (through the proxy): 201 0.033223 s
+POST /api/books?auditBySelfInvocation=true: 201 2.050700 s
+POST /api/books?auditBySelfInvocation=true: 201 2.044964 s
+POST /api/books?auditBySelfInvocation=true: 201 2.040370 s
 
 ### application log
-2026-12-03T12:37:38.098 [nio-8080-exec-4] book 7 created on http-nio-8080-exec-4
-2026-12-03T12:37:38.102 [async-1] writing audit 'BOOK_CREATED' for book 7 on async-1
-2026-12-03T12:37:38.163 [nio-8080-exec-5] book 8 created on http-nio-8080-exec-5
-2026-12-03T12:37:38.163 [async-2] writing audit 'BOOK_CREATED' for book 8 on async-2
-2026-12-03T12:37:38.215 [nio-8080-exec-6] book 9 created on http-nio-8080-exec-6
-2026-12-03T12:37:38.216 [async-3] writing audit 'BOOK_CREATED' for book 9 on async-3
-2026-12-03T12:37:40.111 [async-1] audit row 1 written on async-1
-2026-12-03T12:37:40.167 [async-2] audit row 2 written on async-2
-2026-12-03T12:37:40.219 [async-3] audit row 3 written on async-3
-2026-12-03T12:37:41.281 [nio-8080-exec-8] book 10 created on http-nio-8080-exec-8
-2026-12-03T12:37:41.281 [nio-8080-exec-8] self-invocation caller on http-nio-8080-exec-8
-2026-12-03T12:37:41.281 [nio-8080-exec-8] writing audit 'BOOK_CREATED' for book 10 on http-nio-8080-exec-8
-2026-12-03T12:37:43.285 [nio-8080-exec-8] audit row 4 written on http-nio-8080-exec-8
-2026-12-03T12:37:43.337 [nio-8080-exec-7] book 11 created on http-nio-8080-exec-7
-2026-12-03T12:37:43.337 [nio-8080-exec-7] self-invocation caller on http-nio-8080-exec-7
-2026-12-03T12:37:43.337 [nio-8080-exec-7] writing audit 'BOOK_CREATED' for book 11 on http-nio-8080-exec-7
-2026-12-03T12:37:45.342 [nio-8080-exec-7] audit row 5 written on http-nio-8080-exec-7
-2026-12-03T12:37:45.399 [nio-8080-exec-9] book 12 created on http-nio-8080-exec-9
-2026-12-03T12:37:45.399 [nio-8080-exec-9] self-invocation caller on http-nio-8080-exec-9
-2026-12-03T12:37:45.399 [nio-8080-exec-9] writing audit 'BOOK_CREATED' for book 12 on http-nio-8080-exec-9
-2026-12-03T12:37:47.402 [nio-8080-exec-9] audit row 6 written on http-nio-8080-exec-9
+2026-12-03T13:00:02.078 [nio-8080-exec-3] book 7 created on http-nio-8080-exec-3
+2026-12-03T13:00:02.081 [async-1] writing audit 'BOOK_CREATED' for book 7 on async-1
+2026-12-03T13:00:02.127 [nio-8080-exec-4] book 8 created on http-nio-8080-exec-4
+2026-12-03T13:00:02.127 [async-2] writing audit 'BOOK_CREATED' for book 8 on async-2
+2026-12-03T13:00:02.166 [nio-8080-exec-6] book 9 created on http-nio-8080-exec-6
+2026-12-03T13:00:02.167 [async-3] writing audit 'BOOK_CREATED' for book 9 on async-3
+2026-12-03T13:00:04.090 [async-1] audit row 1 written on async-1
+2026-12-03T13:00:04.130 [async-2] audit row 2 written on async-2
+2026-12-03T13:00:04.170 [async-3] audit row 3 written on async-3
+2026-12-03T13:00:05.222 [nio-8080-exec-7] book 10 created on http-nio-8080-exec-7
+2026-12-03T13:00:05.223 [nio-8080-exec-7] self-invocation caller on http-nio-8080-exec-7
+2026-12-03T13:00:05.223 [nio-8080-exec-7] writing audit 'BOOK_CREATED' for book 10 on http-nio-8080-exec-7
+2026-12-03T13:00:07.226 [nio-8080-exec-7] audit row 4 written on http-nio-8080-exec-7
+2026-12-03T13:00:07.273 [nio-8080-exec-8] book 11 created on http-nio-8080-exec-8
+2026-12-03T13:00:07.273 [nio-8080-exec-8] self-invocation caller on http-nio-8080-exec-8
+2026-12-03T13:00:07.273 [nio-8080-exec-8] writing audit 'BOOK_CREATED' for book 11 on http-nio-8080-exec-8
+2026-12-03T13:00:09.277 [nio-8080-exec-8] audit row 5 written on http-nio-8080-exec-8
+2026-12-03T13:00:09.321 [nio-8080-exec-9] book 12 created on http-nio-8080-exec-9
+2026-12-03T13:00:09.321 [nio-8080-exec-9] self-invocation caller on http-nio-8080-exec-9
+2026-12-03T13:00:09.321 [nio-8080-exec-9] writing audit 'BOOK_CREATED' for book 12 on http-nio-8080-exec-9
+2026-12-03T13:00:11.324 [nio-8080-exec-9] audit row 6 written on http-nio-8080-exec-9
 
 ### select * from audit_log
  id |    action    |                      details                       
@@ -36,8 +36,8 @@ POST /api/books?auditBySelfInvocation=true: 201 2.053926 s
   1 | BOOK_CREATED | book 7 by admin (written on async-1)
   2 | BOOK_CREATED | book 8 by admin (written on async-2)
   3 | BOOK_CREATED | book 9 by admin (written on async-3)
-  4 | BOOK_CREATED | book 10 by admin (written on http-nio-8080-exec-8)
-  5 | BOOK_CREATED | book 11 by admin (written on http-nio-8080-exec-7)
+  4 | BOOK_CREATED | book 10 by admin (written on http-nio-8080-exec-7)
+  5 | BOOK_CREATED | book 11 by admin (written on http-nio-8080-exec-8)
   6 | BOOK_CREATED | book 12 by admin (written on http-nio-8080-exec-9)
 (6 rows)
 

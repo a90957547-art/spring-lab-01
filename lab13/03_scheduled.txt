@@ -1,8 +1,8 @@
-scheduled instance started at 12:37:14 UTC
+scheduled instance started at 12:59:43 UTC
 
 ### Task 3 - PopularBooksRefreshJob, fixedRate 10 min (variant 4)
-2026-12-03T12:37:24.268 [sched-1] popular books refreshed: 4 rows in 9 ms (thread sched-1)
-2026-12-03T12:47:24.246 [sched-1] popular books refreshed: 4 rows in 1 ms (thread sched-1)
+2026-12-03T12:59:50.650 [sched-1] popular books refreshed: 4 rows in 7 ms (thread sched-1)
+2026-12-03T13:09:50.628 [sched-1] popular books refreshed: 4 rows in 1 ms (thread sched-1)
 
 ### GET /api/books/popular
-[{"bookId":1,"title":"Dune","reviews":2,"avgRating":4.50,"refreshedAt":"2026-12-03T12:47:24.245003Z"},{"bookId":3,"title":"The Path of Abai","reviews":1,"avgRating":5.00,"refreshedAt":"2026-12-03T12:47:24.245003Z"},{"bookId":4,"title":"Nineteen Eighty-Four","reviews":1,"avgRating":5.00,"refreshedAt":"2026-12-03T12:47:24.245003Z"},{"bookId":6,"title":"Effective Java","reviews":1,"avgRating":4.00,"refreshedAt":"2026-12-03T12:47:24.245003Z"}]
+[{"bookId":1,"title":"Dune","reviews":2,"avgRating":4.50,"refreshedAt":"2026-12-03T13:09:50.627268Z"},{"bookId":3,"title":"The Path of Abai","reviews":1,"avgRating":5.00,"refreshedAt":"2026-12-03T13:09:50.627268Z"},{"bookId":4,"title":"Nineteen Eighty-Four","reviews":1,"avgRating":5.00,"refreshedAt":"2026-12-03T13:09:50.627268Z"},{"bookId":6,"title":"Effective Java","reviews":1,"avgRating":4.00,"refreshedAt":"2026-12-03T13:09:50.627268Z"}]

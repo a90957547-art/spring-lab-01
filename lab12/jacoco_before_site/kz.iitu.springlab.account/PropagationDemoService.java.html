@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PropagationDemoService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-lab-01</a> &gt; <a href="index.source.html" class="el_package">kz.iitu.springlab.account</a> &gt; <span class="el_source">PropagationDemoService.java</span></div><h1>PropagationDemoService.java</h1><pre class="source lang-java linenums">package kz.iitu.springlab.account;
+
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.math.BigDecimal;
+
+/** Lab 11, task B: the outer method. It debits Alice, writes an audit record, then fails. */
+@Service
+public class PropagationDemoService {
+
+    private final AccountRepository accounts;
+    private final AuditService audit;
+
+<span class="fc" id="L15">    public PropagationDemoService(AccountRepository accounts, AuditService audit) {</span>
+<span class="fc" id="L16">        this.accounts = accounts;</span>
+<span class="fc" id="L17">        this.audit = audit;</span>
+<span class="fc" id="L18">    }</span>
+
+    @Transactional
+    public void withRequiredThenFail(long accountId) {
+<span class="fc" id="L22">        accounts.findById(accountId).orElseThrow().debit(new BigDecimal(&quot;10.00&quot;));</span>
+<span class="fc" id="L23">        audit.recordRequired(&quot;REQUIRED&quot;, &quot;audit written inside the outer transaction&quot;);</span>
+<span class="fc" id="L24">        throw new IllegalStateException(&quot;outer transaction fails after the inner method returned&quot;);</span>
+    }
+
+    @Transactional
+    public void withRequiresNewThenFail(long accountId) {
+<span class="fc" id="L29">        accounts.findById(accountId).orElseThrow().debit(new BigDecimal(&quot;10.00&quot;));</span>
+<span class="fc" id="L30">        audit.recordRequiresNew(&quot;REQUIRES_NEW&quot;, &quot;audit written in its own transaction&quot;);</span>
+<span class="fc" id="L31">        throw new IllegalStateException(&quot;outer transaction fails after the inner method returned&quot;);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

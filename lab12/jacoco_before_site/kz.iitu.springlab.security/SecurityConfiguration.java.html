@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>SecurityConfiguration.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">spring-lab-01</a> &gt; <a href="index.source.html" class="el_package">kz.iitu.springlab.security</a> &gt; <span class="el_source">SecurityConfiguration.java</span></div><h1>SecurityConfiguration.java</h1><pre class="source lang-java linenums">package kz.iitu.springlab.security;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpMethod;
+import org.springframework.security.config.Customizer;
+import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
+import org.springframework.security.crypto.argon2.Argon2PasswordEncoder;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.DelegatingPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.web.SecurityFilterChain;
+
+import java.util.Map;
+
+@Configuration
+@EnableWebSecurity
+<span class="fc" id="L19">public class SecurityConfiguration {</span>
+
+    /**
+     * Rules are checked top to bottom and the first match wins: specific patterns first, and the last line
+     * is denyAll(), so an endpoint nobody remembered to secure is closed rather than open.
+     */
+    @Bean
+    SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
+<span class="fc" id="L27">        http</span>
+<span class="fc" id="L28">                .authorizeHttpRequests(auth -&gt; auth</span>
+<span class="fc" id="L29">                        .requestMatchers(&quot;/&quot;, &quot;/login&quot;, &quot;/css/**&quot;, &quot;/error&quot;).permitAll()</span>
+<span class="fc" id="L30">                        .requestMatchers(HttpMethod.GET, &quot;/books/**&quot;).hasAnyRole(&quot;USER&quot;, &quot;ADMIN&quot;)</span>
+<span class="fc" id="L31">                        .requestMatchers(&quot;/books/**&quot;).hasRole(&quot;ADMIN&quot;)          // create, edit, delete</span>
+<span class="fc" id="L32">                        .requestMatchers(&quot;/admin/**&quot;).hasRole(&quot;ADMIN&quot;)</span>
+<span class="fc" id="L33">                        .requestMatchers(HttpMethod.GET, &quot;/api/**&quot;).hasAnyRole(&quot;USER&quot;, &quot;ADMIN&quot;)</span>
+<span class="fc" id="L34">                        .requestMatchers(HttpMethod.POST, &quot;/api/books/*/reviews&quot;).hasAnyRole(&quot;USER&quot;, &quot;ADMIN&quot;)</span>
+<span class="fc" id="L35">                        .requestMatchers(&quot;/api/**&quot;).hasRole(&quot;ADMIN&quot;)</span>
+<span class="fc" id="L36">                        .anyRequest().denyAll())</span>
+<span class="fc" id="L37">                .formLogin(form -&gt; form.permitAll())</span>
+                // programs (curl, tests) authenticate with HTTP Basic; CSRF stays on for every POST
+<span class="fc" id="L39">                .httpBasic(Customizer.withDefaults())</span>
+<span class="fc" id="L40">                .logout(logout -&gt; logout.logoutSuccessUrl(&quot;/?logout&quot;));</span>
+<span class="fc" id="L41">        return http.build();</span>
+    }
+
+    /**
+     * Variant 4: Argon2 instead of BCrypt. New hashes are written as &quot;{argon2}$argon2id$...&quot;;
+     * hashes stored as &quot;{bcrypt}$2a$10$...&quot; are still verified by BCrypt - the {id} prefix chooses the encoder.
+     */
+    @Bean
+    PasswordEncoder passwordEncoder() {
+<span class="fc" id="L50">        String idForEncode = &quot;argon2&quot;;</span>
+<span class="fc" id="L51">        Map&lt;String, PasswordEncoder&gt; encoders = Map.of(</span>
+<span class="fc" id="L52">                &quot;argon2&quot;, Argon2PasswordEncoder.defaultsForSpringSecurity_v5_8(),</span>
+                &quot;bcrypt&quot;, new BCryptPasswordEncoder());
+<span class="fc" id="L54">        return new DelegatingPasswordEncoder(idForEncode, encoders);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.16.202610240946</span></div></body></html>

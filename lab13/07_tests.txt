@@ -1,19 +1,19 @@
-[ERROR] Tests run: 4, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 5.853 s <<< FAILURE! -- in kz.iitu.springlab.book.BookControllerTest
-[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.63 s -- in kz.iitu.springlab.book.BookServiceSecurityTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.601 s -- in kz.iitu.springlab.security.PasswordEncodingTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.609 s -- in kz.iitu.springlab.review.ReviewRepositoryTest
-[ERROR] Tests run: 4, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.367 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceTest
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceBlankCommentTest
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 s -- in kz.iitu.springlab.account.TransferServiceTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 s -- in kz.iitu.springlab.account.PropagationTest
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in kz.iitu.springlab.account.OptimisticLockingTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in kz.iitu.springlab.account.IsolationTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in kz.iitu.springlab.account.SchemaVersioningTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 s -- in kz.iitu.springlab.author.AuthorCacheTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.589 s -- in kz.iitu.springlab.integration.BookApiIntegrationTest
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.846 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
-[ERROR] Tests run: 35, Failures: 3, Errors: 2, Skipped: 0
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.798 s -- in kz.iitu.springlab.book.BookControllerTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.52 s -- in kz.iitu.springlab.book.BookServiceSecurityTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.496 s -- in kz.iitu.springlab.security.PasswordEncodingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.681 s -- in kz.iitu.springlab.review.ReviewRepositoryTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.302 s -- in kz.iitu.springlab.review.ReviewServiceTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.010 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceBlankCommentTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.100 s -- in kz.iitu.springlab.account.TransferServiceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.040 s -- in kz.iitu.springlab.account.PropagationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in kz.iitu.springlab.account.OptimisticLockingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in kz.iitu.springlab.account.IsolationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in kz.iitu.springlab.account.SchemaVersioningTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in kz.iitu.springlab.author.AuthorCacheTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.028 s -- in kz.iitu.springlab.integration.BookApiIntegrationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.913 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
+[ERROR] Tests run: 35, Failures: 0, Errors: 1, Skipped: 0
 [INFO] BUILD FAILURE
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.110 s -- in kz.iitu.reactivedemo.SlowReactiveControllerTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.383 s -- in kz.iitu.reactivedemo.SlowReactiveControllerTest
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
 [INFO] BUILD SUCCESS

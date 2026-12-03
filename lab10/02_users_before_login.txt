@@ -6,7 +6,7 @@ Migrating schema "public" to version "3 - create review"
 Migrating schema "public" to version "4 - seed reviews"
 Migrating schema "public" to version "5 - security"
 Migrating schema "public" to version "6 - password encoding ids"
-Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.058s)
+Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.045s)
 
 ### select username, password_hash from app_user;  (after the migrations, before any login)
  id | username |                            password_hash                             | len | enabled 

@@ -1,31 +1,31 @@
 
 ### ./mvnw clean verify - the tests-run summary
-[ERROR] Tests run: 4, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 4.218 s <<< FAILURE! -- in kz.iitu.springlab.book.BookControllerTest
-[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.016 s -- in kz.iitu.springlab.book.BookServiceSecurityTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.426 s -- in kz.iitu.springlab.security.PasswordEncodingTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.313 s -- in kz.iitu.springlab.review.ReviewRepositoryTest
-[ERROR] Tests run: 4, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.290 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceTest
-[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.003 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceBlankCommentTest
-[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.115 s -- in kz.iitu.springlab.account.TransferServiceTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in kz.iitu.springlab.account.PropagationTest
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in kz.iitu.springlab.account.OptimisticLockingTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.062 s -- in kz.iitu.springlab.account.IsolationTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.051 s -- in kz.iitu.springlab.account.SchemaVersioningTest
-[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.001 s -- in kz.iitu.springlab.integration.BookApiIntegrationTest
-[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
-[ERROR] Tests run: 33, Failures: 3, Errors: 2, Skipped: 0
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.925 s -- in kz.iitu.springlab.book.BookControllerTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.085 s -- in kz.iitu.springlab.book.BookServiceSecurityTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.512 s -- in kz.iitu.springlab.security.PasswordEncodingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.319 s -- in kz.iitu.springlab.review.ReviewRepositoryTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.359 s -- in kz.iitu.springlab.review.ReviewServiceTest
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.016 s <<< FAILURE! -- in kz.iitu.springlab.review.ReviewServiceBlankCommentTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.154 s -- in kz.iitu.springlab.account.TransferServiceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in kz.iitu.springlab.account.PropagationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in kz.iitu.springlab.account.OptimisticLockingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s -- in kz.iitu.springlab.account.IsolationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in kz.iitu.springlab.account.SchemaVersioningTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.525 s -- in kz.iitu.springlab.integration.BookApiIntegrationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in kz.iitu.springlab.SpringLab01ApplicationTests
+[ERROR] Tests run: 33, Failures: 0, Errors: 1, Skipped: 0
 [INFO] BUILD FAILURE
 
 ### Testcontainers in the log
-2026-12-03T12:37:32.280Z  INFO 4751 --- [spring-lab-01] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
-2026-12-03T12:37:32.342Z  INFO 4751 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
-2026-12-03T12:37:32.844Z  INFO 4751 --- [spring-lab-01] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
-2026-12-03T12:37:33.312Z  INFO 4751 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
-2026-12-03T12:37:33.332Z  INFO 4751 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
-2026-12-03T12:37:33.541Z  INFO 4751 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
-2026-12-03T12:37:33.693Z  INFO 4751 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 5131a50462d720ef9b2f1cd4d8d3cc451bd3708f5e2ca800987d2bee9117edb6
-2026-12-03T12:37:34.100Z  INFO 4751 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.559398703S
-2026-12-03T12:37:34.106Z  INFO 4751 --- [spring-lab-01] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
-2026-12-03T12:37:34.107Z  INFO 4751 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
-2026-12-03T12:37:34.108Z  INFO 4751 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
-2026-12-03T12:37:34.108Z  INFO 4751 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
+2026-12-03T13:00:17.593Z  INFO 5025 --- [spring-lab-01] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-03T13:00:17.638Z  INFO 5025 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-03T13:00:18.228Z  INFO 5025 --- [spring-lab-01] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-03T13:00:18.708Z  INFO 5025 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-03T13:00:18.731Z  INFO 5025 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+2026-12-03T13:00:18.975Z  INFO 5025 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-03T13:00:19.177Z  INFO 5025 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 8b2bb5747ae87200b5c56e5be22a035a0bf8ef608d9b6ecf8e5e627bfbc86fb9
+2026-12-03T13:00:19.609Z  INFO 5025 --- [spring-lab-01] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.633849207S
+2026-12-03T13:00:19.615Z  INFO 5025 --- [spring-lab-01] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-03T13:00:19.616Z  INFO 5025 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-03T13:00:19.617Z  INFO 5025 --- [spring-lab-01] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-03T13:00:19.618Z  INFO 5025 --- [spring-lab-01] [           main] tc.postgres:17-alpine                    : Creating container for image: postgres:17-alpine
