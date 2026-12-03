@@ -1,5 +1,6 @@
 package kz.iitu.springlab.book;
 
+import kz.iitu.springlab.audit.AuditLogWriter;
 import kz.iitu.springlab.security.SecurityConfiguration;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -30,6 +31,7 @@ class BookControllerTest {
 
     @Autowired MockMvc mockMvc;
     @MockitoBean BookService service;
+    @MockitoBean AuditLogWriter audit;   // lab 13: the controller hands the audit row to it
 
     @Test
     @WithMockUser(roles = "USER")

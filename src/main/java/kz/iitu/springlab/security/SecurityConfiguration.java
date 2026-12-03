@@ -2,6 +2,7 @@ package kz.iitu.springlab.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.core.env.Environment;
 import org.springframework.http.HttpMethod;
 import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
@@ -23,17 +24,27 @@ public class SecurityConfiguration {
      * is denyAll(), so an endpoint nobody remembered to secure is closed rather than open.
      */
     @Bean
-    SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
+    SecurityFilterChain filterChain(HttpSecurity http, Environment environment) throws Exception {
         http
-                .authorizeHttpRequests(auth -> auth
+                .authorizeHttpRequests(auth -> {
+                    if (environment.matchesProfiles("perf")) {
+                        // Lab 13, task 4: the load test calls /api/slow without credentials (a password check
+                        // per request would be measured instead of the threads). Only under the perf profile,
+                        // the only profile in which the endpoint exists at all (web.SlowController).
+                        auth.requestMatchers(HttpMethod.GET, "/api/slow").permitAll();
+                    }
+                    auth
                         .requestMatchers("/", "/login", "/css/**", "/error").permitAll()
+                        .requestMatchers("/actuator/health").permitAll()                // lab 13
+                        .requestMatchers("/actuator/**").hasRole("ADMIN")               // lab 13: /actuator/caches
                         .requestMatchers(HttpMethod.GET, "/books/**").hasAnyRole("USER", "ADMIN")
                         .requestMatchers("/books/**").hasRole("ADMIN")          // create, edit, delete
                         .requestMatchers("/admin/**").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.GET, "/api/**").hasAnyRole("USER", "ADMIN")
                         .requestMatchers(HttpMethod.POST, "/api/books/*/reviews").hasAnyRole("USER", "ADMIN")
                         .requestMatchers("/api/**").hasRole("ADMIN")
-                        .anyRequest().denyAll())
+                        .anyRequest().denyAll();
+                })
                 .formLogin(form -> form.permitAll())
                 // programs (curl, tests) authenticate with HTTP Basic; CSRF stays on for every POST
                 .httpBasic(Customizer.withDefaults())
